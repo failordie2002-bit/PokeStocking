@@ -1,8 +1,12 @@
 {
-  "generated_utc": "2026-11-28T17:03:07.797269+00:00",
+  "generated_utc": "2026-11-28T21:01:27.338775+00:00",
   "feeds_attempted": 10,
-  "feeds_succeeded": 8,
+  "feeds_succeeded": 7,
   "feed_errors": [
+    {
+      "source": "Google News: sealed TCG booster store allocation November 2026",
+      "error": "HTTPError"
+    },
     {
       "source": "Reddit PKMNTCGDeals",
       "error": "HTTPError"
@@ -12,15 +16,15 @@
       "error": "HTTPError"
     }
   ],
-  "mentions_this_run": 1,
-  "unique_mentions_retained": 46,
+  "mentions_this_run": 31,
+  "unique_mentions_retained": 49,
   "games_observed": {
-    "Pokémon": 33,
-    "Other / emerging TCG": 13
+    "Pokémon": 35,
+    "Other / emerging TCG": 14
   },
   "retailers_observed": {
     "Amazon": 4,
-    "Unspecified": 37,
+    "Unspecified": 40,
     "Walmart": 3,
     "Target": 2
   },
