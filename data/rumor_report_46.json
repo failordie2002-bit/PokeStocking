@@ -1,13 +1,29 @@
 {
-  "generated_utc": "2026-11-28T17:47:36.267962+00:00",
+  "generated_utc": "2026-11-28T21:47:39.980156+00:00",
   "feeds_attempted": 5,
-  "feeds_succeeded": 4,
+  "feeds_succeeded": 0,
   "feed_failures": [
+    {
+      "feed": "Google News: new trading card games sealed products restock",
+      "type": "HTTPError"
+    },
+    {
+      "feed": "Google News: Pokemon cards Staunton Waynesboro Harrisonburg Charlottesville restock",
+      "type": "TimeoutError"
+    },
+    {
+      "feed": "Google News: new TCG product release retailer allocations",
+      "type": "TimeoutError"
+    },
+    {
+      "feed": "Google News: Pokemon cards Walmart Thursday stocking rumors",
+      "type": "HTTPError"
+    },
     {
       "feed": "Reddit PKMNTCGDeals",
       "type": "HTTPError"
     }
   ],
-  "public_mentions": 64,
+  "public_mentions": 67,
   "status": "OK - feed coverage may be partial"
 }
