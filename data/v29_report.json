@@ -1,6 +1,6 @@
 {
   "version": "29.0",
-  "checked_at": "2026-11-30T02:01:09.321525+00:00",
+  "checked_at": "2026-11-30T05:52:19.037721+00:00",
   "api_keys_required": false,
   "games": [
     "Battle Spirits Saga",
@@ -8,8 +8,6 @@
     "Digimon",
     "Disney Lorcana",
     "Dragon Ball Super",
-    "Final Fantasy TCG",
-    "Flesh and Blood",
     "Gundam",
     "Kayou",
     "Magic: The Gathering",
@@ -22,7 +20,7 @@
     "Weiß Schwarz",
     "Yu-Gi-Oh!"
   ],
-  "online_candidates": 414,
+  "online_candidates": 375,
   "products_checked": 80,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
@@ -36,7 +34,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Target",
@@ -45,7 +43,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -54,7 +52,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -63,7 +61,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Kohls",
@@ -72,7 +70,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Lowes",
@@ -81,7 +79,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "GameStop",
@@ -90,7 +88,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Ross",
@@ -99,7 +97,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Burlington",
@@ -108,7 +106,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Five Below",
@@ -117,7 +115,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -126,7 +124,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "CVS",
@@ -135,7 +133,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -144,574 +142,572 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-11-30T02:01:09.321525+00:00"
+      "checked_at": "2026-11-30T05:52:19.037721+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 47,
-    "product_http_429": 5,
-    "no_explicit_pickup_evidence:http_429,http_404": 2,
-    "no_explicit_pickup_evidence:http_200,http_200": 26
+    "product_http_301": 69,
+    "product_http_429": 11
   },
   "checks": [
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Power Partnership Tin [Mewtwo & Mew GX] - SM - Unified Minds (SM11)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "2-Pack Blister [Raikou] (3-tab)",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 02 Paldea Evolved- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration Booster Bundle",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 03 Obsidian Flames- Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration Mini Tin [Lapras]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 03 Obsidian Flames- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration Mini Tin [Moltres]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 04 Paradox Rift- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration Mini Tin [Zapdos]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 05 Temporal Forces- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration ex Tin [Greninja ex] (Retail Version)",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 06 Twilight Masquerade- Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "30th Celebration ex Tin [Sylveon ex] (Retail Version)",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 07 Stellar Crown- Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Ancient Roar Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 07 Stellar Crown- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Ascended Heroes Tin [Mega Emboar ex]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 08 Surging Sparks- Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Ascended Heroes Tin [Mega Feraligatr ex]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 4.5 Paldean Fates - Skeledirge ex Premium Collection Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Ascended Heroes Tin [Mega Meganium ex]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 6.5 Shrouded Fable - Mini Tin",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Astral Radiance Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet Paldean Fates- Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Astral Radiance Elite Trainer Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Sword & Shield - Battle Styles Booster Display Box (36 Packs)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Astral Radiance Pokemon Center Elite Trainer Box (Exclusive)",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: Sword & Shield-Lost Origin Booster Display Box (36 Packs)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Azure Legends Tin [Dialga ex] (International Version)",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: V Forces Tin [Mew V]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Battle Partner Booster Pack",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokémon TCG: V Powers Tin [Pikachu V] (International Version)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Battle Partners Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Beyond Assassin's Creed (ACR)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Beyond Assassin's Creed (ACR)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Box Collector (12ct) Wilds of Eldraine (WOE)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Box Collector (12ct) Wilds of Eldraine (WOE)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Box Set (30ct) The Lost Caverns of Ixalan (LCI)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Collector Outlaws of Thunder Junction (OTJ)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Collector Outlaws of Thunder Junction (OTJ)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Pack Draft : The Lost Caverns of Ixalan (LCI)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Pack Set : The Lost Caverns of Ixalan (LCI)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Bloomburrow (BLB)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Bloomburrow (BLB)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Duskmourn House of Horror (DSK)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Duskmourn House of Horror (DSK)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Foundations (FDN)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Foundations (FDN)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Modern Horizons 3 (MH3)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Modern Horizons 3 (MH3)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Murders at Karlov Manor (MKM)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Booster Play Murders at Karlov Manor (MKM)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Jumpstart Foundations (FDN) Booster",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Jumpstart Foundations (FDN) Booster",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Outlaws of Thunder Junction (OTJ) Booster Play",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Outlaws of Thunder Junction (OTJ) Booster Play",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Phyrexia All Will Be One (ONE) Booster Set",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Magic: The Gathering",
-      "product": "MTG Phyrexia All Will Be One (ONE) Booster Set",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Battle Styles Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Black Bolt Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Black Bolt Booster Pack",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Black Bolt Elite Trainer Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Brilliant Stars Booster Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Pokemon Mega Construx Pokeball Case",
+      "product": "Brilliant Stars Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Celebrations Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Celebrations Pokemon Center Elite Trainer Box (Exclusive)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Chaos Rising Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Chaos Rising Booster Bundle",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Chilling Reign Elite Trainer Box [Ice Rider Calyrex]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Darkness Ablaze Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Destined Rivals Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Destined Rivals Sleeved Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Enhanced 2-Pack Blister Pack [Gengar, Marshadow, Team Rocket's Mimikyu]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Fusion Strike Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Fusion Strike Pokemon Center Elite Trainer Box (Exclusive)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Inferno X Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Journey Together 3 Pack Blister [Yanmega]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Journey Together Booster Bundle",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Journey Together Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "League Battle Deck [Mega Lucario ex]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "League Battle Decks [Reshiram & Charizard GX]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Lost Origin Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Lumiose City Mini Tin [Salamence & Litleo]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Battle Deck (Mega Diancie ex)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Battle Deck (Mega Gengar ex)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Brave Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Brave Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Charizard Tin (Mega Charizard Y)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Dream ex Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Dream ex Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Evolution Elite Trainer Box [Mega Gardevoir]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Evolution Elite Trainer Box [Mega Lucario]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Moonlit Tin [Mega Gengar ex]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Symphonia Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Mega Symphonia Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Meowth - 013 (EX Series Collector's Tin)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Night Wanderer Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Night Wanderer Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Obsidian Flames Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Obsidian Flames Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Paldea Evolved Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Paldea Partners Tin [Quaquaval ex]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Paldean Fates Elite Trainer Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Paradise Dragona Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Perfect Order 3 Pack Blister [Chikorita]",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Perfect Order Booster Bundle",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Booster Pack : Spark of Rebellion",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Perfect Order Single Pack Blister [Makuhita]",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Booster Pack : Spark of Rebellion",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Phantasmal Flames Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Pikachu with Grey Felt Hat (SEALED)",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Shadows of the Galaxy Booster",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Shadows of the Galaxy Booster",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Pitch Black Sleeved Booster Pack",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Twilight of the Republic Booster",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Pokemon Card 151 Booster Box",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Twenty Sided Store",
-      "game": "Star Wars: Unlimited",
-      "product": "SWU Twilight of the Republic Booster",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Disney Lorcana",
-      "product": "Lorcana - Gift Boxes",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Disney Lorcana",
-      "product": "Lorcana - Gift Boxes",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Disney Lorcana",
-      "product": "Lorcana - Gift Boxes",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Assassin's Creed - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Final Fantasy TCG",
-      "product": "Universes Beyond: Final Fantasy - Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Gundam",
-      "product": "Gundam Card Game - Steel Requiem Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Gundam",
-      "product": "Gundam Card Game - Steel Requiem Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "product": "Pokemon GO Elite Trainer Box",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "product": "Pokemon Stacking Tin: Psychic",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "product": "Prismatic Evolutions Elite Trainer Box",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
+      "retailer": "Big Pack Hobby Shop",
       "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "product": "Prismatic Evolutions Mini Tin [Jolteon]",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Rival Battle Deck [Marnie]",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Rival Battle Deck [Steven]",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Shining Fates Elite Trainer Box",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Shrouded Fable 3 Pack Blister [Pecharunt]",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Riftbound",
-      "product": "Riftbound - League of Legends TCG: Starter/Boosters",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Big Pack Hobby Shop",
+      "game": "Pokémon",
+      "product": "Silver Tempest Booster Box",
+      "result": "product_http_429",
       "observations": 0
     }
   ],
