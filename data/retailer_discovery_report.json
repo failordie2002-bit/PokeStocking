@@ -1,126 +1,25 @@
 {
   "version": "11.2",
-  "checked_at": "2026-12-01T14:01:02.558346+00:00",
-  "total_store_records": 4838,
-  "candidate_retailer_websites": 79,
+  "checked_at": "2026-12-01T19:55:10.093293+00:00",
+  "total_store_records": 8059,
+  "candidate_retailer_websites": 126,
   "checked_this_run": 30,
-  "new_retailers_registered": 0,
-  "total_registered_retailers": 15,
-  "next_cursor": 27,
+  "new_retailers_registered": 4,
+  "total_registered_retailers": 19,
+  "next_cursor": 57,
   "checks": [
     {
-      "name": "Warhammer",
-      "host": "www.warhammer.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.warhammer.com/products.json?limit=250"
-    },
-    {
-      "name": "Waterloo Games",
-      "status": "already_registered"
-    },
-    {
-      "name": "Whistle Stop Toy & Hobby",
-      "host": "www.whistlestophobbies.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.whistlestophobbies.com/products.json?limit=250"
-    },
-    {
-      "name": "Alpha Comics & Games",
-      "host": "alphacomics.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://alphacomics.com/products.json?limit=250"
-    },
-    {
-      "name": "Atlantis Games & Comics",
-      "status": "already_registered"
-    },
-    {
-      "name": "Bleecker Trading",
-      "status": "already_registered"
-    },
-    {
-      "name": "Brooklyn Game Lab",
-      "host": "brooklyngamelab.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://brooklyngamelab.com/products.json?limit=250"
-    },
-    {
-      "name": "Better World Imaginarium",
-      "host": "bwitoys.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://bwitoys.com/products.json?limit=250"
-    },
-    {
-      "name": "CAMP",
-      "host": "camp.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://camp.com/products.json?limit=250"
-    },
-    {
-      "name": "Cardrade",
-      "status": "already_registered"
-    },
-    {
-      "name": "Central Gaming Corps",
-      "host": "centralgamingcorps.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://centralgamingcorps.com/products.json?limit=250"
-    },
-    {
-      "name": "Child’s Play Toys and Books",
-      "status": "already_registered"
-    },
-    {
-      "name": "Fabric Friends & Dolls",
-      "host": "fabricfriendsdolls.com",
-      "status": "error",
-      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "name": "Games Kastle College Park",
-      "host": "gamekastle.com",
-      "status": "not_eligible",
-      "supported": false,
+      "name": "On Deck",
+      "host": "ondecktcg.com",
+      "status": "registered",
+      "supported": true,
       "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "Gamestoria",
-      "host": "gamestoria.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://gamestoria.com/products.json?limit=250"
-    },
-    {
-      "name": "Infinite Comics & Cards",
-      "host": "infinitecomicsandcards.com",
-      "status": "error",
-      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "name": "The Kite Loft",
-      "host": "kiteloft.com",
-      "status": "not_eligible",
-      "supported": false,
-      "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "Lab20 Cards",
-      "host": "lab20cards.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://lab20cards.com/products.json?limit=250"
-    },
-    {
-      "name": "Latta's Toy Station",
-      "host": "lattas.com",
-      "status": "error",
-      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "name": "Mamba Collectibles",
-      "status": "already_registered"
+      "matching_products": 5,
+      "examples": [
+        "Perfect Order Pokemon Center Elite Trainer Box - ME03: Perfect Order",
+        "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir] - ME01: Mega Evolution",
+        "White Flare Pokemon Center Elite Trainer Box (Exclusive) - SV: White Flare"
+      ]
     },
     {
       "name": "One Eyed Jacques",
@@ -129,10 +28,37 @@
       "reason": "HTTPError: 404 Client Error: Not Found for url: https://oneeyedjacques.com/products.json?limit=250"
     },
     {
+      "name": "O. P. Taylor's",
+      "host": "optaylors.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
+    },
+    {
+      "name": "Parker, Banner, Kent & Wayne",
+      "host": "pbkwcomics.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://pbkwcomics.com/products.json?limit=250"
+    },
+    {
+      "name": "Picante TCG",
+      "host": "picantetcg.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://picantetcg.com/products.json?limit=250"
+    },
+    {
       "name": "Revolution Cards",
       "host": "revolutioncardsllc.com",
       "status": "error",
       "reason": "HTTPError: 401 Client Error: Unauthorized for url: https://revolutioncardsllc.com/products.json?limit=250"
+    },
+    {
+      "name": "Rocket's Hideout",
+      "host": "rockets-hideout.com",
+      "status": "error",
+      "reason": "ValueError: Not a public DNS destination"
     },
     {
       "name": "Shenanigans",
@@ -142,6 +68,12 @@
       "feed_products": 250,
       "matching_products": 0,
       "examples": []
+    },
+    {
+      "name": "Sloomoo Institute",
+      "host": "sloomoo.com",
+      "status": "error",
+      "reason": "ValueError: Redirect not followed"
     },
     {
       "name": "Squishable",
@@ -166,6 +98,25 @@
       "host": "theboosterbox.com",
       "status": "error",
       "reason": "HTTPError: 404 Client Error: Not Found for url: https://theboosterbox.com/products.json?limit=250"
+    },
+    {
+      "name": "The Gathering Place",
+      "host": "thegatheringplacegames.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://thegatheringplacegames.com/products.json?limit=250"
+    },
+    {
+      "name": "Hydropump Pokeshop",
+      "host": "thehydropumppokeshop.com",
+      "status": "registered",
+      "supported": true,
+      "feed_products": 250,
+      "matching_products": 31,
+      "examples": [
+        "Pokémon TCG: Team Rocket's Mewtwo ex League Battle Deck",
+        "Grand Archive TCG: Mortal Ambition Starter Deck",
+        "Magic: The Gathering - Star Trek Play Booster Box"
+      ]
     },
     {
       "name": "The Last Toy Store",
@@ -193,6 +144,102 @@
       "host": "titangamesandhobbies.com",
       "status": "error",
       "reason": "ValueError: Not a public DNS destination"
+    },
+    {
+      "name": "Toy Lair",
+      "host": "toylairrva.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
+    },
+    {
+      "name": "Toys & Co.",
+      "host": "toysandco.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://toysandco.com/products.json?limit=250"
+    },
+    {
+      "name": "Toys Unleashed",
+      "host": "toysunleashed.square.site",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://toysunleashed.square.site/products.json?limit=250"
+    },
+    {
+      "name": "Triangle Area Trading Cards",
+      "host": "triangleatc.com",
+      "status": "registered",
+      "supported": true,
+      "feed_products": 247,
+      "matching_products": 37,
+      "examples": [
+        "Pokemon - Sword & Shield - Silver Tempest Booster Pack",
+        "Pokemon - Scarlet & Violet - Destined Rivals Sleeved Booster Pack",
+        "Pokemon - Scarlet & Violet - 151 Booster Pack"
+      ]
+    },
+    {
+      "name": "Twenty Sided Store",
+      "status": "already_registered"
+    },
+    {
+      "name": "Ultimate Comics",
+      "host": "ultimatecomics.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://ultimatecomics.com/products.json?limit=250"
+    },
+    {
+      "name": "The Uncommons",
+      "host": "uncommonsnyc.com",
+      "status": "error",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://uncommonsnyc.com/products.json?limit=250"
+    },
+    {
+      "name": "Valentino Card Shop",
+      "host": "valentinocardshop.com",
+      "status": "registered",
+      "supported": true,
+      "feed_products": 130,
+      "matching_products": 18,
+      "examples": [
+        "Disney Lorcana: Attack of the Vine! Booster Box",
+        "Disney Lorcana: Whispers in the Well Booster Box",
+        "Yu-Gi-Oh: Chaos Origins Booster Display"
+      ]
+    },
+    {
+      "name": "One, Two Kangaroo Toys",
+      "host": "villageatshirlington.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://villageatshirlington.com/products.json?limit=250"
+    },
+    {
+      "name": "World of Mirth",
+      "host": "worldofmirth.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
+    },
+    {
+      "name": "757 Sports Collectibles",
+      "host": "www.757sc.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
+    },
+    {
+      "name": "Ali Cat Toys & Gifts",
+      "host": "www.alicattoys.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
     }
   ],
   "inventory_scope": "online_only",
