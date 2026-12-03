@@ -1,6 +1,6 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-03T07:04:13.403736+00:00",
+  "checked_at": "2026-12-03T11:07:58.953387+00:00",
   "api_keys_required": false,
   "games": [
     "Battle Spirits Saga",
@@ -36,7 +36,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Target",
@@ -45,7 +45,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -54,7 +54,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -63,7 +63,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Kohls",
@@ -72,7 +72,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Lowes",
@@ -81,7 +81,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "GameStop",
@@ -90,7 +90,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Ross",
@@ -99,7 +99,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Burlington",
@@ -108,7 +108,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Five Below",
@@ -117,7 +117,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -126,7 +126,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "CVS",
@@ -135,7 +135,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -144,572 +144,572 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-03T07:04:13.403736+00:00"
+      "checked_at": "2026-12-03T11:07:58.953387+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 30,
-    "product_http_429": 30,
-    "no_explicit_pickup_evidence:http_429,http_404": 20
+    "no_explicit_pickup_evidence:http_404,http_404": 18,
+    "product_http_301": 60,
+    "product_http_429": 2
   },
   "checks": [
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
-      "product": "Miss Buckingham Stussy (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
+      "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Miss Buckingham Stussy (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Miss Buckingham Stussy (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ms. Monday [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ms. Monday [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ms. Monday [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ms. Monday [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ms. Monday [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nami (Super Rare Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nico Robin [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nojiko [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nojiko [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nojiko [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nojiko [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Nojiko [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pasia [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pasia [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pasia [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pasia [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pasia [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pink Hornet [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pink Hornet [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pink Hornet [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pink Hornet [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Pink Hornet [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Chewbacca - Cool Backpack (3) (3) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Chewbacca - Cool Backpack (3) (3) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Chewbacca - Cool Backpack (3) (3) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Chewbacca - Cool Backpack (3) (3) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Chewbacca - Cool Backpack (3) (3) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "General Veers - Prepared (2) (2) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "General Veers - Prepared (2) (2) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "General Veers - Prepared (2) (2) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "General Veers - Prepared (2) (2) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "General Veers - Prepared (2) (2) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Moff Gideon - Cold Calling (1) (1) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Moff Gideon - Cold Calling (1) (1) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Moff Gideon - Cold Calling (1) (1) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Moff Gideon - Cold Calling (1) (1) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Star Wars: Unlimited",
+      "product": "Moff Gideon - Cold Calling (1) (1) [2026 Gift Box]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Hyperia City Booster Box - Hyperia City (14)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Hyperia City Booster Pack - Hyperia City (14)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Into the Inklands Booster Pack - Into the Inklands (3)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Reign of Jafar Sleeved Booster Pack - Reign of Jafar (8)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack - Rise of the Floodborn (2)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Shimmering Skies Sleeved Booster Pack - Shimmering Skies (5)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Kayou",
+      "product": "My Little Pony TCG: S03 Nightmare Night Booster Display",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Magic: The Gathering",
+      "product": "Magic The Gathering The Hobbit Play Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Marvel Super Heroes Play Booster",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Star Trek Play Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece Adventure on Kami's Island Booster Pack - Adventure on Kami's Island (OP15-EB04)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece Legacy of the Master Booster Pack - Legacy of the Master (OP12)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece Mini Tin Vol. 3 -Shanks- (Ryuda Artwork) - One Piece Promotion Cards (OP-PR)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece Starter Deck EX: Luffy & Ace - Starter Deck EX: Luffy & Ace (ST-30)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece The Dominance of God Sleeved Booster Pack - The Dominance of God (OP18)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece Two Legends - Booster Pack - Two Legends (OP08)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece: The Worlds Strongest Warriors Booster Box (OP-17)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "One Piece",
+      "product": "One Piece: The Worlds Strongest Warriors Booster Pack (OP-17)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "POKEMON CHINESE GEM PACK VOL 6 booster box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "POKEMON CHINESE GEM PACK VOL 6 booster pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "POKEMON JAPANESE MEGA DREAM BOOSTER BOX",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon 2026 Super Break Poke Stars Series 3 (5)Box Case PRE-ORDER",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Astral Radiance Booster Pack - SWSH10: Astral Radiance (SWSH10)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Astral Radiance Elite Trainer Box - SWSH10: Astral Radiance (SWSH10)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Battle Styles Booster Pack - SWSH05: Battle Styles (SWSH05)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Black Bolt Booster Pack - SV: Black Bolt (BLK)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Black Bolt Elite Trainer Box - SV: Black Bolt (BLK)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Brilliant Stars Booster Pack - SWSH09: Brilliant Stars (SWSH09)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Cosmic Eclipse booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Crown Zenith Pokemon Center Elite Trainer Box Plus - SWSH: Crown Zenith (CRZ)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Delta Reign Pokemon Center Elite Trainer Box (Exclusive) - ME06: Delta Reign (DLR)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Destined Rivals Booster Box Case - SV10: Destined Rivals (DRI)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Destined Rivals Elite Trainer Box Case - SV10: Destined Rivals (DRI)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Fall 2020 Collector's Chest Tin - SWSH04: Vivid Voltage (SWSH04)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Fusion Strike Booster Pack - SWSH08: Fusion Strike (SWSH08)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon GO Elite Trainer Box - Pokemon GO (PGO)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Journey Together Booster Box Case - SV09: Journey Together (JTG)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Journey Together Pokemon Center Elite Trainer Box (Exclusive) - SV09: Journey Together (JTG)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon MEGA Expansion 30th Celebration Japanese Booster Box - M6a: MEGA Expansion 30th Celebration (m6a)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Obsidian Flames Elite Trainer Box - SV03: Obsidian Flames (OBF)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Pitch Black Booster Bundle Case - ME05: Pitch Black (PBL)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Prismatic Evolutions Elite Trainer Case - SV: Prismatic Evolutions (PRE)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Prismatic Evolutions Surprise Box Case - SV: Prismatic Evolutions (PRE)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Scarlet & Violet Violet Ex Japanese Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Shining Fates Elite Trainer Box - Shining Fates (SHF)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Storm Japanese Emeralda Booster Box - M6: Storm Emeralda (m6)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Storm Japanese Emeralda Booster Pack - M6: Storm Emeralda (m6)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Sun & Moon Elite Trainer Box [Lunala] [Solgaleo]- SM Base Set (SM01)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Sword & Shield Elite Trainer Box Plus [Zamazenta] - SWSH04: Vivid Voltage (SWSH04)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon TCG: 30th Celebration Battle Deck",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon TCG: League Battle Deck - Mega Greninja ex",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Twilight Masquerade Elite Trainer Box - SV06: Twilight Masquerade (TWM)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon Vivid Voltage Elite Trainer Box - SWSH04: Vivid Voltage (SWSH04)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon White Flare Booster Pack - SV: White Flare (WHT)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon: 30th Celebration - Mini Tin",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon: Chinese Gemstones Volume 4 Booster Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Riftbound",
+      "product": "Riftbound - League of Legends TCG: Origins Booster Display",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Riftbound",
+      "product": "Riftbound Gift of the Rift Bundle - Gift of the Rift Bundle (GRFT)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Riftbound",
+      "product": "Riftbound Unleashed - Booster Pack - Unleashed (VEN)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Riftbound",
+      "product": "Riftbound Vendetta - Booster Pack - Vendetta (VEN)",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh! Beyond the Brave Core Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh!: Glorious Victors Booster Box",
       "result": "product_http_429",
       "observations": 0
     }
