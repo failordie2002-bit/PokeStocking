@@ -1,29 +1,23 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-04T10:25:20.538342+00:00",
+  "checked_at": "2026-12-04T21:10:15.305832+00:00",
   "api_keys_required": false,
   "games": [
-    "Battle Spirits Saga",
-    "Cardfight!! Vanguard",
     "Digimon",
     "Disney Lorcana",
-    "Dragon Ball Super",
     "Final Fantasy TCG",
-    "Flesh and Blood",
-    "Grand Archive",
     "Gundam",
     "Kayou",
     "Magic: The Gathering",
     "One Piece",
     "Pokémon",
     "Riftbound",
-    "Sorcery: Contested Realm",
     "Star Wars: Unlimited",
     "Union Arena",
     "Weiß Schwarz",
     "Yu-Gi-Oh!"
   ],
-  "online_candidates": 501,
+  "online_candidates": 215,
   "products_checked": 80,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
@@ -37,7 +31,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Target",
@@ -46,7 +40,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -55,7 +49,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -64,7 +58,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Kohls",
@@ -73,7 +67,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Lowes",
@@ -82,7 +76,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "GameStop",
@@ -91,7 +85,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Ross",
@@ -100,7 +94,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Burlington",
@@ -109,7 +103,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Five Below",
@@ -118,7 +112,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -127,7 +121,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "CVS",
@@ -136,7 +130,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -145,574 +139,574 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-04T10:25:20.538342+00:00"
+      "checked_at": "2026-12-04T21:10:15.305832+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 30,
-    "product_http_429": 30,
-    "no_explicit_pickup_evidence:http_429,http_404": 19,
-    "product_http_301": 1
+    "no_explicit_pickup_evidence:http_200,http_200": 32,
+    "no_explicit_pickup_evidence:http_404,http_404": 32,
+    "product_http_429": 12,
+    "no_explicit_pickup_evidence:http_429,http_404": 4
   },
   "checks": [
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Waterloo Games",
+      "game": "Riftbound",
+      "product": "Riftbound: League of Legends - Radiance Boosters (10/23 Release)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Waterloo Games",
+      "game": "Riftbound",
+      "product": "Riftbound: League of Legends - Radiance Boosters (10/23 Release)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Waterloo Games",
+      "game": "Riftbound",
+      "product": "Riftbound: League of Legends - Radiance Boosters (10/23 Release)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Avatar the Last Airbender Jumpstart Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Bloomburrow Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Marvel Super Heroes Bundle Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Marvel Super Heroes Collector Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Marvel Super Heroes Draft Night Bundle Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Marvel Super Heroes Jumpstart Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Marvel Super Heroes Play Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Return to Ravnica Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "Nivea, Beloved Battlemage [Mystery Booster: Commander Edition]",
+      "product": "MTG: Shadows Over Innistrad Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "MTG: Streets of New Capenna Set Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "MTG: The Hobbit Bundle Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "MTG: The Hobbit Collector Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "MTG: The Hobbit Gift Bundle",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "MTG: The Hobbit Play Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "Magic the Gathering Edge of Eternities Play Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
       "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "product": "Magic the Gathering Marvel Super Heroes Gift Bundle Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: 2023 Gift Collection Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: Red Monkey.D.Luffy Starter Deck ST 31",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Everforger [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: The Time of Battle Booster Box (OP-16)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Mystery Booster [Unknown Event]",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: The World's Strongest Warriors Booster Box (OP17)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Mystery Booster [Unknown Event]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon 30th Celebration Booster Bundle Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Mystery Booster [Unknown Event]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Abyss Eye Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Mystery Booster [Unknown Event]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Jet Black Spirit Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "The Mystery Booster [Unknown Event]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Mega Dream Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Peerless Fighters Master Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Skyscraping Perfection Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Snow Hazard Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Japanese: Storm Emeralda Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon Mega Evolution Vileplume 2-Booster Blister Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: 30th Celebration Elite Trainer Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: 30th Celebration Knock Out Collection Box",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: 30th Celebration Mini Tin",
       "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: 30th Celebration Tech Sticker Collection Blister",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Ascended Heroes Tin",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Celebrations Mini Tin",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Destined Rivals Elite Trainer Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Greninja ex Premium Collection Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black 3-Pack Blister",
       "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Booster Bundle Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Checklane Blister Pack",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Strong Bonds Tin",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Toxtricity V Collection Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh! Chaos Origins Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh! Magnificent Monsters Bundle",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Cardrade",
+      "game": "Gundam",
+      "product": "Gundam Card Game - GD02 Dual Impact - Booster Display (24 packs)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Cardrade",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh! - Blazing Dominion (1st Edition) - Booster Display",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Amethyst Mandala Advanced Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Cyber Eden Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Extra Booster: Versus Monsters Booster Box (EX09)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Hackers' Slumber Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Hero of Hope Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Protector of Light Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: Sinister Order Booster Box (EX-10)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Digimon",
+      "product": "Digimon TCG: World Convergence Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Archazia's Island Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Azurite Sea Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Shimmering Skies Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: The First Chapter Starter Deck (Amber & Amethyst)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: The First Chapter Starter Deck (Emerald & Ruby)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: The First Chapter Starter Deck (Sapphire & Steel)",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Ursula's Return Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Whispers in the Well Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Whispers in the Well Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Whispers in the Well Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Wilds Unknown Two-Player Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
+      "game": "Disney Lorcana",
+      "product": "Lorcana TCG: Winterspell Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Tolabow, Loch Rascal [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
+      "product": "Magic: The Gathering - Commander 2013 Decks (Sealed Case) [C13]",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
+      "product": "Magic: The Gathering - Lorwyn Eclipsed Play Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "product": "Magic: The Gathering - Secrets of Strixhaven Play Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
+      "product": "Magic: The Gathering: Avacyn Restored Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "product": "Magic: The Gathering: Bloomburrow Play Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
+      "product": "Magic: The Gathering: Edge Of Eternities Play Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
+      "product": "Magic: The Gathering: Eternal Masters Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "product": "Magic: The Gathering: Modern Masters 2017 Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Hydropump Pokeshop",
       "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "Magic: The Gathering",
-      "product": "Venser, Visionary Traveler [Mystery Booster: Commander Edition]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Rebecca (Heroine Leader) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Ripley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Russian [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shinobu [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Shirley [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Take Care, Everybody. [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Tashigi [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "Moore Sports & Trading Cards",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering Secrets of Strixhaven Collector Booster Omega",
-      "result": "product_http_301",
+      "product": "Magic: The Gathering: Modern Masters Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     }
   ],
