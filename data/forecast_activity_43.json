@@ -1,8 +1,59 @@
 {
   "version": "43.0",
-  "public_sighting_feed_checked": "2026-12-05T20:42:36.006215+00:00",
+  "public_sighting_feed_checked": "2026-12-06T03:19:57.861579+00:00",
   "social_feed_checked": "2026-12-06T01:40:52.612783+00:00",
   "events": [
+    {
+      "id": "sighting:597223fe7a990bb42dd4a57f",
+      "kind": "community_sighting",
+      "title": "Reported near store Pokémon TCG Posted from the store",
+      "retailer": "Walmart",
+      "game": "Pokemon",
+      "city": "Morgantown",
+      "state": "WV",
+      "lat": 39.634503699999996,
+      "lon": -79.9576677,
+      "reported_at": "2026-12-06T01:19:57.861579+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=walmart",
+      "store_id": "",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
+    {
+      "id": "sighting:447f9255cb8d399dd4d7495f",
+      "kind": "community_sighting",
+      "title": "Reported near store Delta Reign Elite Trainer Box Posted from the store",
+      "retailer": "Walmart",
+      "game": "Pokemon",
+      "city": "Fairmont",
+      "state": "WV",
+      "lat": 39.4712247,
+      "lon": -80.1729229,
+      "reported_at": "2026-12-05T22:19:57.861579+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=walmart",
+      "store_id": "store-3067",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
+    {
+      "id": "sighting:9db4c867d2bf4f533e74ca86",
+      "kind": "community_sighting",
+      "title": "Reported near store Pokémon TCG Posted from the store",
+      "retailer": "Walmart",
+      "game": "Pokemon",
+      "city": "Fairmont",
+      "state": "WV",
+      "lat": 39.4712247,
+      "lon": -80.1729229,
+      "reported_at": "2026-12-05T22:19:57.861579+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=walmart",
+      "store_id": "store-3067",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
     {
       "id": "sighting:ec6fa764ad05e9cc57fb1294",
       "kind": "community_sighting",
@@ -116,6 +167,23 @@
       "lat": 38.998706999999996,
       "lon": -76.9065949,
       "reported_at": "2026-12-05T00:41:25.613509+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=target",
+      "store_id": "store-3526",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
+    {
+      "id": "sighting:362a9277becdec33fb7ae259",
+      "kind": "community_sighting",
+      "title": "Reported near store Pokémon TCG Posted from the store",
+      "retailer": "Target",
+      "game": "Pokemon",
+      "city": "Greenbelt",
+      "state": "MD",
+      "lat": 38.998706999999996,
+      "lon": -76.9065949,
+      "reported_at": "2026-12-05T00:19:57.861579+00:00",
       "source_url": "https://restockd.app/pokemon-in-store?retailer=target",
       "store_id": "store-3526",
       "store_match_verified": false,
@@ -4628,7 +4696,7 @@
       "location_precision": "approximate_city"
     }
   ],
-  "community_sighting_count": 272,
+  "community_sighting_count": 276,
   "location_tagged_social_leads": 0,
   "note": "City locations are approximate; social posts and sightings do not prove shelf stock. Only repeated verified exact-store reports support weekday watch patterns."
 }
