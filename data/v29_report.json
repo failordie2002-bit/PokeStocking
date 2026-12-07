@@ -1,6 +1,6 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-06T22:55:11.496645+00:00",
+  "checked_at": "2026-12-07T08:54:01.447179+00:00",
   "api_keys_required": false,
   "games": [
     "Digimon",
@@ -27,7 +27,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Target",
@@ -36,7 +36,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -45,7 +45,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -54,7 +54,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Kohls",
@@ -63,7 +63,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Lowes",
@@ -72,7 +72,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "GameStop",
@@ -81,7 +81,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Ross",
@@ -90,7 +90,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Burlington",
@@ -99,7 +99,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Five Below",
@@ -108,7 +108,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -117,7 +117,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "CVS",
@@ -126,7 +126,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -135,12 +135,14 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-06T22:55:11.496645+00:00"
+      "checked_at": "2026-12-07T08:54:01.447179+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 51,
-    "no_explicit_pickup_evidence:http_200,http_200": 8
+    "no_explicit_pickup_evidence:http_404,http_404": 39,
+    "product_http_429": 9,
+    "no_explicit_pickup_evidence:http_200,http_200": 8,
+    "no_explicit_pickup_evidence:http_429,http_404": 3
   },
   "checks": [
     {
@@ -420,56 +422,56 @@
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Mega Forces Tin",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Mega Forces Tin",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Mega Forces Tin",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Scarlet & Violet - 151 Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Scarlet & Violet - Destined Rivals Sleeved Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Scarlet & Violet - Paldean Fates Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Sword & Shield - Evolving Skies Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - Sword & Shield - Silver Tempest Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
@@ -532,28 +534,28 @@
       "retailer": "Triangle Area Trading Cards",
       "game": "Digimon",
       "product": "Digimon Card Game - Digimon Generation Advanced Booster Box (AD-01)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Digimon",
       "product": "Digimon Card Game - Ignition of X Booster Box (BT27)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Digimon",
       "product": "Digimon Card Game - Rubeusdramon Starter Deck",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Digimon",
       "product": "Digimon Card Game - Yukinamon Starter Deck (BD02)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     }
   ],
