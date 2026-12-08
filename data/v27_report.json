@@ -1,319 +1,320 @@
 {
   "version": "27.0",
-  "checked_at": "2026-12-08T05:07:24.910761+00:00",
-  "source_online_candidates": 232,
+  "checked_at": "2026-12-08T18:42:41.812718+00:00",
+  "source_online_candidates": 286,
   "checked_this_run": 60,
-  "verified_this_run": 59,
-  "fresh_online_observations": 59,
-  "online_in_stock": 23,
-  "online_out_of_stock": 36,
-  "verified_store_observations": 17,
-  "store_in_stock": 4,
-  "next_cursor": 27,
+  "verified_this_run": 13,
+  "fresh_online_observations": 13,
+  "online_in_stock": 6,
+  "online_out_of_stock": 7,
+  "verified_store_observations": 0,
+  "store_in_stock": 0,
+  "next_cursor": 87,
   "check_outcomes": {
-    "verified": 59,
-    "ambiguous_variant": 1
+    "verified": 13,
+    "http_404": 12,
+    "http_301": 35
   },
   "checks": [
     {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Pokemon - Scarlet & Violet - 151 Booster Pack",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Pokemon - Scarlet & Violet - Paldean Fates Booster Pack",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Pokemon - Sword & Shield - Silver Tempest Booster Pack",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Pokemon - Scarlet & Violet - Destined Rivals Sleeved Booster Pack",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Riftbound: League of Legends - Gift of the Rift Bundle",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Star Wars Unlimited: Homeworlds Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Star Wars Unlimited: Homeworlds Carbonite Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Star Wars: Unlimited - Icons 2027 Edition Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Star Wars: Unlimited - 2026 Giftbox",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Weiss Schwarz - Rascal Does Not Dream of Santa Claus Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "product": "Yu-Gi-Oh! - Glorious Victors Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "product": "MTG Phyrexia All Will Be One (ONE) Booster Set",
-      "result": "verified"
-    },
-    {
-      "retailer": "Twenty Sided Store",
-      "product": "MTG Phyrexia All Will Be One (ONE) Booster Set",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "Disney Lorcana: Attack of the Vine! Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "Disney Lorcana: Whispers in the Well Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "FINAL FANTASY - Gift Bundle",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "FINAL FANTASY - Play Booster Display",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "Magic: The Gathering Foundations - Play Booster Display",
-      "result": "verified"
-    },
-    {
-      "retailer": "Valentino Card Shop",
-      "product": "Yu-Gi-Oh: Chaos Origins Booster Display",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Battle Spirits Saga - Dawn of History Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Battle Spirits Saga - False Gods Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Cardfight!! Vanguard: Knights of Rebirth Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Cardfight!! Vanguard: Dimensional Transcendence Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Cardfight!! Vanguard: Fated Clash Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Lorcana: Floodborn Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Magic the Gathering: March of the Machines Epilogue Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Magic the Gathering: Murders at Karlov Manor Play Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "ONE PIECE TCG Starter Deck",
-      "result": "ambiguous_variant"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Sorcery: Contested Realm Beta Starter Decks",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Weiss Schwarz 30th Anniversary Trial Deck: Dengeki Bunko [English Edition]",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Weiss Schwarz: Avatar the Last Airbender Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Curio Cavern",
-      "product": "Weiss Schwarz: That Time I Got Reincarnated as a Slime Booster Box",
-      "result": "verified"
-    },
-    {
-      "retailer": "Games and Stuff",
-      "product": "DISNEY LORCANA HYPERIA CITY BEAST GIFT BOX",
+      "retailer": "Bleecker Trading",
+      "product": "Pokemon Japanese: Super Electric Breaker Booster Box",
       "result": "verified"
     },
     {
       "retailer": "Bleecker Trading",
-      "product": "Digimon: Hackers' Slumber Booster Box",
+      "product": "Unified Minds Pokemon Sun & Moon Booster Box",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "MTG: Outlaws of Thunder Junction Play Boosters Box",
+      "retailer": "Cardrade",
+      "product": "Digimon TCG - BT08 Booster Box - New Awakening",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "MTG: Marvel's Spider-Man Bundle",
+      "retailer": "Cardrade",
+      "product": "Digimon TCG -EX04 Booster Box - Alternative Being",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "MTG: Marvel's Spider-Man Collector Booster Box",
+      "retailer": "Cardrade",
+      "product": "Digimon TCG - Gift Box - 2023",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "MTG: Marvel's Spider-Man Play Booster Box",
+      "retailer": "Cardrade",
+      "product": "Flesh and Blood - Dusk Till Dawn - Booster Box",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "MTG: Murders at Karlov Manor Play Booster Box",
+      "retailer": "Cardrade",
+      "product": "Yugioh - Cyberstorm Access - Booster Box",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "One Piece: Carrying On His Will Booster Box (OP13)",
+      "retailer": "The Game Store and More",
+      "product": "MTG: Marvel Super Heroes - Jumpstart Booster Pack - MTG: Marvel Super Heroes",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "One Piece: Romance Dawn Booster Box (OP01 Wave 2)",
+      "retailer": "Mamba Collectibles",
+      "product": "Digimon Advanced Starter Deck Amethyst Mandala (ST-22)",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "One Piece: Two Legends Booster Box (OP08)",
+      "retailer": "Mamba Collectibles",
+      "product": "Magic The Gathering Avatar The Last Airbender Jumpstart Booster Display",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Destined Rivals Kangaskhan Bundle (3 PK)",
+      "retailer": "Mamba Collectibles",
+      "product": "Magic The Gathering Teenage Mutant Ninja Turtles Bundle",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Destined Rivals Three-Booster Zebstrika Blister",
+      "retailer": "Mamba Collectibles",
+      "product": "Magic The Gathering Teenage Mutant Ninja Turtles Play Booster Display",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Gallade V Hidden Potential Tin",
+      "retailer": "Mamba Collectibles",
+      "product": "Team Rocket Unlimited Booster Box",
       "result": "verified"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Japanese: Mega Brave Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "My Little Pony-Trading Card Game-Hearth's Warming Eve, Premium Bundle",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Japanese: Night Wanderer Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "My Little Pony-Trading Card Game-Nightmare Night, Premium Bundle",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Japanese: Violet EX Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "NARUTO-Smriti Collectible Cards-Earth Scroll-Collector Box-003",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Japanese: Scarlet ex Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "NARUTO-Smriti Collectible Cards-Earth Scroll-Collector Box(10 packs)-003",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon Japanese: The Glory of Team Rocket Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "NARUTO-Smriti Collectible Cards-NINJA AGE-Premium Collector Box-001",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Journey Together Enhanced Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One sealed box-NARUTO-Smriti Collectible Cards-Earth Scroll-Collector Box(10 packs)-003",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Elite Trainer Box (Gardevoir)",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case (24 Boxes) My Little Pony-Friendship Eternal Cards-Fun Moments Edition-001A-NA-Series 1",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Elite Trainer Box (Lucario)",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case-KPop Demon Hunters-Collectible Trading Cards-Classic Edition-001-NA-Series 1-A(24 Boxes, 20 Packs per Box)",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Mega Latias EX Collection Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case-KPop Demon Hunters-Collectible Trading Cards-Classic Edition-002",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Pokemon Center Elite Trainer Box (Gardevoir)",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case-KPop Demon Hunters-Collectible Trading Cards-Energy Edition-002",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Pokemon Center Elite Trainer Box (Lucario)",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case-KPop Demon Hunters-Collectible Trading Cards-Energy Edition(16 Boxes)",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Booster Box",
-      "result": "verified"
+      "retailer": "Kayou Official Store",
+      "product": "One Sealed Case-My Little Pony-Friendship Eternal Cards-Moon Edition-002A-NA-Series 2(16 boxes, 12 packs per box)",
+      "result": "http_404"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Booster Bundle",
-      "result": "verified"
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chinese Booster Packs - Random",
+      "result": "http_301"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Evolution Mini Tin",
-      "result": "verified"
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Magic: The Gathering Secrets of Strixhaven Collector Booster Omega",
+      "result": "http_301"
     },
     {
-      "retailer": "Bleecker Trading",
-      "product": "Pokemon: Mega Kangaskhan EX Premium Collection Box",
-      "result": "verified"
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Magic: The Gathering Secrets of Strixhaven Play Booster Sleeve",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "One Piece Carrying On His Will Sleeved Booster Pack - Carrying On His Will (OP13)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "One Piece Extra Booster: One Piece Heroines Edition Sleeved Booster Pack - Extra Booster: One Piece Heroines Edition (EB-03)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "One Piece The Time of Battle Booster Pack - The Time of Battle (OP16)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "One Piece Trading Card Game Starter Deck Egghead (ENGLISH, 51 Cards)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon 151 Booster Pack - SV: Scarlet & Violet 151 (MEW)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon 151 Elite Trainer Box - SV: Scarlet & Violet 151 (MEW)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "POKEMON 151 SURPRISE - POKEMON SLIM PACK BOOSTER BOX - SIMPLIFIED CHINESE",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Booster Bundle - ME: Ascended Heroes (ASC)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Booster Bundle - ME: Ascended Heroes (ASC) sealed case",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Booster Pack - ME: Ascended Heroes (ASC)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Mini Tin Display - ME: Ascended Heroes (ASC)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive) - ME: Ascended Heroes (ASC)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Ascended Heroes Tin",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Battle Styles Elite Trainer Box [Rapid Strike Urshifu] (Blue) - SWSH05: Battle Styles (SWSH05)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Black Bolt Booster Bundle - SV: Black Bolt (BLK)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Black Bolt Pokemon Center Elite Trainer Box (Exclusive) - SV: Black Bolt (BLK)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Burning Shadows Elite Trainer Box - SM - Burning Shadows (SM03)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Card 151 Booster Box - SV2a: Pokemon Card 151 (SV2a) Japanese",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Celebrations Elite Trainer Box - Celebrations (CLB)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Champion's Path Elite Trainer Box - Champion's Path (CHP)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chaos Rising Booster Box - ME04: Chaos Rising (CRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chaos Rising Booster Bundle - ME04: Chaos Rising (CRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chaos Rising Booster Pack - ME04: Chaos Rising (CRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chaos Rising Elite Trainer Box - ME04: Chaos Rising (CRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chaos Rising Pokemon Center Elite Trainer Box - ME04: Chaos Rising (CRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Chilling Reign Elite Trainer Box [Shadow Rider Calyrex] - SWSH06: Chilling Reign (SWSH06)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokémon Chinese 151 Slim booster box",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "POKEMON CHINESE CSVC9.5 CRYSTAL GATHERING booster box",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Crimson Invasion Elite Trainer Box - SM - Crimson Invasion (SM04)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokémon Crown Zenith Booster Pack - SWSH: Crown Zenith (CRZ)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Destined Rivals Booster Bundle - SV10: Destined Rivals (DRI)",
+      "result": "http_301"
+    },
+    {
+      "retailer": "Moore Sports & Trading Cards",
+      "product": "Pokemon Destined Rivals Elite Trainer Box - SV10: Destined Rivals (DRI)",
+      "result": "http_301"
     }
   ],
   "gamestop_status": "No access to blocked search pages; only verified existing store data",
