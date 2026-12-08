@@ -1,8 +1,25 @@
 {
   "version": "43.0",
-  "public_sighting_feed_checked": "2026-12-07T03:37:52.999937+00:00",
-  "social_feed_checked": "2026-12-07T08:05:41.964099+00:00",
+  "public_sighting_feed_checked": "2026-12-08T02:19:27.750074+00:00",
+  "social_feed_checked": "2026-12-07T21:52:15.873936+00:00",
   "events": [
+    {
+      "id": "sighting:b733ece577938a9636eed3c9",
+      "kind": "community_sighting",
+      "title": "Reported near store Cynthia's Garchomp ex Premium Collection Posted from the store",
+      "retailer": "Target",
+      "game": "Pokemon",
+      "city": "Wesley Chapel",
+      "state": "NC",
+      "lat": 35.000093,
+      "lon": -80.697047,
+      "reported_at": "2026-12-07T19:19:27.750074+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=target",
+      "store_id": "store-7470",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
     {
       "id": "sighting:25585576004ef27de59eb9af",
       "kind": "community_sighting",
@@ -14,6 +31,23 @@
       "lat": 36.8407554,
       "lon": -76.1036873,
       "reported_at": "2026-12-07T00:37:52.999937+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=walmart",
+      "store_id": "",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
+    {
+      "id": "sighting:67d371436253bce6b6669f15",
+      "kind": "community_sighting",
+      "title": "Iono’s Bellibolt ex Premium Collection",
+      "retailer": "Walmart",
+      "game": "Pokemon",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "lat": 36.8407554,
+      "lon": -76.1036873,
+      "reported_at": "2026-12-07T00:19:27.750074+00:00",
       "source_url": "https://restockd.app/pokemon-in-store?retailer=walmart",
       "store_id": "",
       "store_match_verified": false,
@@ -4832,7 +4866,7 @@
       "location_precision": "approximate_city"
     }
   ],
-  "community_sighting_count": 284,
+  "community_sighting_count": 286,
   "location_tagged_social_leads": 0,
   "note": "City locations are approximate; social posts and sightings do not prove shelf stock. Only repeated verified exact-store reports support weekday watch patterns."
 }
