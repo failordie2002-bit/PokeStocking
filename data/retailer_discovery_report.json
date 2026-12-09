@@ -1,37 +1,77 @@
 {
   "version": "11.2",
-  "checked_at": "2026-12-08T17:58:48.443546+00:00",
+  "checked_at": "2026-12-09T03:32:06.351031+00:00",
   "total_store_records": 8059,
   "candidate_retailer_websites": 126,
   "checked_this_run": 30,
   "new_retailers_registered": 0,
   "total_registered_retailers": 22,
-  "next_cursor": 63,
+  "next_cursor": 93,
   "checks": [
     {
-      "name": "Rocket's Hideout",
-      "host": "rockets-hideout.com",
+      "name": "The Carcosa Club",
+      "host": "www.carcosaclub.com",
       "status": "error",
-      "reason": "ValueError: Not a public DNS destination"
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.carcosaclub.com/products.json?limit=250"
     },
     {
-      "name": "Shenanigans",
-      "host": "shenanigans.toys",
+      "name": "Carytown Dolls & Bears",
+      "host": "www.carytowndollsandbears.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.carytowndollsandbears.com/products.json?limit=250"
+    },
+    {
+      "name": "Chess Forum",
+      "host": "www.chessforum.com",
       "status": "not_eligible",
       "supported": false,
-      "feed_products": 250,
+      "feed_products": 102,
       "matching_products": 0,
       "examples": []
     },
     {
-      "name": "Sloomoo Institute",
-      "host": "sloomoo.com",
+      "name": "Captain Chuck's Comics",
+      "host": "www.chuckscomics.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://www.chuckscomics.com/products.json?limit=250"
+    },
+    {
+      "name": "Cosmic Hearth Games",
+      "host": "www.cosmichearthgames.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.cosmichearthgames.com/products.json?limit=250"
+    },
+    {
+      "name": "Curio Cavern",
+      "status": "already_registered"
+    },
+    {
+      "name": "Curiosity Video Games & More",
+      "host": "www.curiosityvideogames.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.curiosityvideogames.com/products.json?limit=250"
+    },
+    {
+      "name": "DAD'S C.A.T.S.",
+      "host": "www.dadscats.com",
       "status": "error",
       "reason": "ValueError: Redirect not followed"
     },
     {
-      "name": "Squishable",
-      "host": "squishable.com",
+      "name": "East Coast Airsoft",
+      "host": "www.eastcoastairsoft.net",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.eastcoastairsoft.net/products.json?limit=250"
+    },
+    {
+      "name": "Egg-cellent",
+      "host": "www.eggcellentmtoys.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.eggcellentmtoys.com/products.json?limit=250"
+    },
+    {
+      "name": "Franklin's Toys",
+      "host": "www.franklinstoystore.com",
       "status": "not_eligible",
       "supported": false,
       "feed_products": 250,
@@ -39,8 +79,14 @@
       "examples": []
     },
     {
-      "name": "Stone Blue Hobbies",
-      "host": "stonebluehobbies.com",
+      "name": "Game Knights",
+      "host": "www.gameknightsshepherdstown.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.gameknightsshepherdstown.com/products.json?limit=250"
+    },
+    {
+      "name": "Gamers-Corps",
+      "host": "www.gamers-corps.com",
       "status": "not_eligible",
       "supported": false,
       "feed_products": 250,
@@ -48,24 +94,40 @@
       "examples": []
     },
     {
-      "name": "The Booster Box Trading Card Games",
-      "host": "theboosterbox.com",
+      "name": "Warhammer",
+      "host": "www.games-workshop.com",
       "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://theboosterbox.com/products.json?limit=250"
+      "reason": "ValueError: Redirect not followed"
     },
     {
-      "name": "The Gathering Place",
-      "host": "thegatheringplacegames.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://thegatheringplacegames.com/products.json?limit=250"
-    },
-    {
-      "name": "Hydropump Pokeshop",
+      "name": "Games and Stuff",
       "status": "already_registered"
     },
     {
-      "name": "The Last Toy Store",
-      "host": "thelasttoystore.com",
+      "name": "Game Theory",
+      "host": "www.gametheorystore.com",
+      "status": "error",
+      "reason": "ValueError: Redirect not followed"
+    },
+    {
+      "name": "Gaming Giant",
+      "status": "already_registered"
+    },
+    {
+      "name": "Gaming Underground, LLC",
+      "host": "www.gamingundergroundllc.com",
+      "status": "error",
+      "reason": "HTTPError: 410 Client Error: Gone for url: https://www.gamingundergroundllc.com/products.json?limit=250"
+    },
+    {
+      "name": "Get Some Game",
+      "host": "www.getsomegame.com",
+      "status": "error",
+      "reason": "HTTPError: 410 Client Error: Gone for url: https://www.getsomegame.com/products.json?limit=250"
+    },
+    {
+      "name": "Little Dickens",
+      "host": "www.givensbooks.com",
       "status": "not_eligible",
       "supported": false,
       "feed_products": 250,
@@ -73,136 +135,65 @@
       "examples": []
     },
     {
-      "name": "The Playful Educator",
-      "host": "theplayfuleducator.shop",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://theplayfuleducator.shop/products.json?limit=250"
+      "name": "Go Bananas",
+      "host": "www.gobananastoys.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
     },
     {
-      "name": "Third Eye Comics",
-      "host": "thirdeyecomics.com",
+      "name": "Hex & Co",
+      "host": "www.hexnyc.com",
       "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://thirdeyecomics.com/products.json?limit=250"
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.hexnyc.com/products.json?limit=250"
     },
     {
-      "name": "Titan Games & Hobbies",
-      "host": "titangamesandhobbies.com",
+      "name": "Hobby Lobby",
+      "host": "www.hobbylobby.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.hobbylobby.com/products.json?limit=250"
+    },
+    {
+      "name": "Hobbytown",
+      "host": "www.hobbytown.com",
+      "status": "error",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.hobbytown.com/products.json?limit=250"
+    },
+    {
+      "name": "Hobby Works",
+      "host": "www.hobbyworks.com",
+      "status": "error",
+      "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.hobbyworks.com', port=443): Max retries exceeded with url: /products.json?limit=250 (Caused by Conne"
+    },
+    {
+      "name": "Huzzah Hobbies",
+      "host": "www.huzzahhobbies.com",
+      "status": "error",
+      "reason": "ValueError: Redirect not followed"
+    },
+    {
+      "name": "Jersey's Cards & Comics LLC",
+      "status": "already_registered"
+    },
+    {
+      "name": "Kinder Haus Toys",
+      "host": "www.kinderhaus.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.kinderhaus.com/products.json?limit=250"
+    },
+    {
+      "name": "Life Is Good-Kitty Hawk Kites",
+      "host": "www.kittyhawk.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.kittyhawk.com/products.json?limit=250"
+    },
+    {
+      "name": "Laughing Coffin - Hobby Shop & Social Club",
+      "host": "www.lcgpc.com",
       "status": "error",
       "reason": "ValueError: Not a public DNS destination"
-    },
-    {
-      "name": "Toy Lair",
-      "host": "toylairrva.com",
-      "status": "not_eligible",
-      "supported": false,
-      "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "Toys & Co.",
-      "host": "toysandco.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://toysandco.com/products.json?limit=250"
-    },
-    {
-      "name": "Toys Unleashed",
-      "host": "toysunleashed.square.site",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://toysunleashed.square.site/products.json?limit=250"
-    },
-    {
-      "name": "Triangle Area Trading Cards",
-      "status": "already_registered"
-    },
-    {
-      "name": "Twenty Sided Store",
-      "status": "already_registered"
-    },
-    {
-      "name": "Ultimate Comics",
-      "host": "ultimatecomics.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://ultimatecomics.com/products.json?limit=250"
-    },
-    {
-      "name": "The Uncommons",
-      "host": "uncommonsnyc.com",
-      "status": "error",
-      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "name": "Valentino Card Shop",
-      "status": "already_registered"
-    },
-    {
-      "name": "One, Two Kangaroo Toys",
-      "host": "villageatshirlington.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://villageatshirlington.com/products.json?limit=250"
-    },
-    {
-      "name": "World of Mirth",
-      "host": "worldofmirth.com",
-      "status": "not_eligible",
-      "supported": false,
-      "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "757 Sports Collectibles",
-      "host": "www.757sc.com",
-      "status": "not_eligible",
-      "supported": false,
-      "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "Ali Cat Toys & Gifts",
-      "host": "www.alicattoys.com",
-      "status": "not_eligible",
-      "supported": false,
-      "feed_products": 250,
-      "matching_products": 0,
-      "examples": []
-    },
-    {
-      "name": "Atomic Empire",
-      "host": "www.atomicempire.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.atomicempire.com/products.json?limit=250"
-    },
-    {
-      "name": "Bennys Card Vault",
-      "host": "www.bennyscardvault.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bennyscardvault.com/products.json?limit=250"
-    },
-    {
-      "name": "Black Mountain Game Works",
-      "host": "www.bhgameworksco.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bhgameworksco.com/products.json?limit=250"
-    },
-    {
-      "name": "Bitfrost",
-      "host": "www.bifrostgamesnyc.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bifrostgamesnyc.com/products.json?limit=250"
-    },
-    {
-      "name": "Billy Reagan Collectibles",
-      "host": "www.billyreagancollectibles.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.billyreagancollectibles.com/products.json?limit=250"
-    },
-    {
-      "name": "Build-A-Bear Workshop",
-      "host": "www.buildabear.com",
-      "status": "error",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.buildabear.com/products.json?limit=250"
     }
   ],
   "inventory_scope": "online_only",
