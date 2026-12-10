@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-08T22:23:35.152512+00:00",
+  "generated_at": "2026-12-10T01:29:52.952274+00:00",
   "forecasts": [
+    {
+      "store_id": "store-7830",
+      "retailer": "Target",
+      "city": "Southern Pines",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-08",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
     {
       "store_id": "store-7470",
       "retailer": "Target",
@@ -59,8 +75,8 @@
       "observation_count": 7,
       "forecast_type": "historical_estimate",
       "confidence": "medium",
-      "earliest_date": "2026-12-04",
-      "latest_date": "2026-12-14",
+      "earliest_date": "2026-12-08",
+      "latest_date": "2026-12-18",
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=walmart"
       ]
