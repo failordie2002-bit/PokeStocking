@@ -1,8 +1,42 @@
 {
   "version": "43.0",
-  "public_sighting_feed_checked": "2026-12-13T04:41:33.100438+00:00",
-  "social_feed_checked": "2026-12-13T13:26:29.485904+00:00",
+  "public_sighting_feed_checked": "2026-12-14T03:52:08.128466+00:00",
+  "social_feed_checked": "2026-12-14T06:26:01.449311+00:00",
   "events": [
+    {
+      "id": "sighting:125874a37907bffe79781c5f",
+      "kind": "community_sighting",
+      "title": "Reported near store Pokémon TCG Posted from the store",
+      "retailer": "Target",
+      "game": "Pokemon",
+      "city": "Bowie",
+      "state": "MD",
+      "lat": 38.95233845,
+      "lon": -76.7350083,
+      "reported_at": "2026-12-13T23:52:08.128466+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=target",
+      "store_id": "",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
+    {
+      "id": "sighting:c1812b34121e8ed0b37a4108",
+      "kind": "community_sighting",
+      "title": "Reported near store 30th Celebration Battle Deck Posted from the store",
+      "retailer": "Target",
+      "game": "Pokemon",
+      "city": "Newport News",
+      "state": "VA",
+      "lat": 37.11225935,
+      "lon": -76.5078056,
+      "reported_at": "2026-12-13T19:52:08.128466+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=target",
+      "store_id": "store-1499",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
     {
       "id": "sighting:cbc879f43e65cc004f28f8d7",
       "kind": "community_sighting",
@@ -5274,7 +5308,7 @@
       "location_precision": "approximate_city"
     }
   ],
-  "community_sighting_count": 310,
+  "community_sighting_count": 312,
   "location_tagged_social_leads": 0,
   "note": "City locations are approximate; social posts and sightings do not prove shelf stock. Only repeated verified exact-store reports support weekday watch patterns."
 }
