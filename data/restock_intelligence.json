@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-15T08:39:12.833468+00:00",
+  "generated_at": "2026-12-16T05:01:24.250451+00:00",
   "forecasts": [
+    {
+      "store_id": "store-6718",
+      "retailer": "Target",
+      "city": "Huntersville",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-15",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
+    {
+      "store_id": "store-7715",
+      "retailer": "Best Buy",
+      "city": "Matthews",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-14",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=best-buy"
+      ]
+    },
+    {
+      "store_id": "store-3067",
+      "retailer": "Walmart",
+      "city": "Fairmont",
+      "state": "WV",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-14",
+      "observation_count": 9,
+      "forecast_type": "historical_estimate",
+      "confidence": "medium",
+      "earliest_date": "2026-12-15",
+      "latest_date": "2026-12-21",
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
     {
       "store_id": "store-1499",
       "retailer": "Target",
@@ -111,22 +159,6 @@
       "latest_date": null,
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=target"
-      ]
-    },
-    {
-      "store_id": "store-3067",
-      "retailer": "Walmart",
-      "city": "Fairmont",
-      "state": "WV",
-      "game": "pokemon",
-      "last_observed_date": "2026-12-09",
-      "observation_count": 8,
-      "forecast_type": "historical_estimate",
-      "confidence": "medium",
-      "earliest_date": "2026-12-13",
-      "latest_date": "2026-12-21",
-      "source_urls": [
-        "https://restockd.app/pokemon-in-store?retailer=walmart"
       ]
     },
     {
