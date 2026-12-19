@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-18T16:46:16.274036+00:00",
+  "generated_at": "2026-12-19T15:54:12.138423+00:00",
   "forecasts": [
+    {
+      "store_id": "store-1879",
+      "retailer": "Walmart",
+      "city": "Yorktown",
+      "state": "VA",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-18",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-7102",
+      "retailer": "Walmart",
+      "city": "Nashville",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-18",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-7118",
+      "retailer": "Walmart",
+      "city": "Sanford",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-18",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-4403",
+      "retailer": "Walmart",
+      "city": "Mount Airy",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-18",
+      "observation_count": 3,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-4459",
+      "retailer": "Target",
+      "city": "Brandywine",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-18",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
     {
       "store_id": "store-6781",
       "retailer": "Walmart",
@@ -155,8 +235,8 @@
       "observation_count": 9,
       "forecast_type": "historical_estimate",
       "confidence": "medium",
-      "earliest_date": "2026-12-15",
-      "latest_date": "2026-12-21",
+      "earliest_date": "2026-12-19",
+      "latest_date": "2026-12-25",
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=walmart"
       ]
@@ -482,22 +562,6 @@
       ]
     },
     {
-      "store_id": "store-4403",
-      "retailer": "Walmart",
-      "city": "Mount Airy",
-      "state": "MD",
-      "game": "pokemon",
-      "last_observed_date": "2026-12-03",
-      "observation_count": 2,
-      "forecast_type": "insufficient_evidence",
-      "confidence": "insufficient",
-      "earliest_date": null,
-      "latest_date": null,
-      "source_urls": [
-        "https://restockd.app/pokemon-in-store?retailer=walmart"
-      ]
-    },
-    {
       "store_id": "store-260",
       "retailer": "Walmart",
       "city": "Vienna",
@@ -683,8 +747,8 @@
       "observation_count": 5,
       "forecast_type": "historical_estimate",
       "confidence": "medium",
-      "earliest_date": "2026-12-16",
-      "latest_date": "2026-12-20",
+      "earliest_date": "2026-12-20",
+      "latest_date": "2026-12-24",
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=target"
       ]
