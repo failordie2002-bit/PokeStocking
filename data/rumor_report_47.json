@@ -1,10 +1,38 @@
 {
-  "generated_utc": "2026-12-20T14:35:06.795802+00:00",
+  "generated_utc": "2026-12-20T20:07:20.271040+00:00",
   "feeds_attempted": 10,
-  "feeds_succeeded": 7,
+  "feeds_succeeded": 0,
   "feed_errors": [
     {
-      "source": "Google News: Union Arena trading cards Charlottesville Virginia",
+      "source": "Google News: Sam's Club trading cards Virginia restock",
+      "error": "TimeoutError"
+    },
+    {
+      "source": "Google News: Costco trading cards Virginia restock",
+      "error": "HTTPError"
+    },
+    {
+      "source": "Google News: CVS Pokemon packs restock",
+      "error": "TimeoutError"
+    },
+    {
+      "source": "Google News: small independent TCG stores sealed booster restock",
+      "error": "TimeoutError"
+    },
+    {
+      "source": "Google News: new trading card game booster retail availability",
+      "error": "TimeoutError"
+    },
+    {
+      "source": "Google News: TCG specialty shop restock announcements",
+      "error": "TimeoutError"
+    },
+    {
+      "source": "Google News: trading card games new release December 2026",
+      "error": "HTTPError"
+    },
+    {
+      "source": "Google News: sealed TCG booster store allocation December 2026",
       "error": "HTTPError"
     },
     {
@@ -16,7 +44,7 @@
       "error": "HTTPError"
     }
   ],
-  "mentions_this_run": 2,
+  "mentions_this_run": 0,
   "unique_mentions_retained": 69,
   "games_observed": {
     "Other / emerging TCG": 23,
