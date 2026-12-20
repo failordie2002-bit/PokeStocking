@@ -1,9 +1,8 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-20T20:16:42.866110+00:00",
+  "checked_at": "2026-12-20T23:49:25.997752+00:00",
   "api_keys_required": false,
   "games": [
-    "Battle Spirits Saga",
     "Cardfight!! Vanguard",
     "Digimon",
     "Disney Lorcana",
@@ -16,13 +15,12 @@
     "One Piece",
     "Pokémon",
     "Riftbound",
-    "Sorcery: Contested Realm",
     "Star Wars: Unlimited",
     "Union Arena",
     "Weiß Schwarz",
     "Yu-Gi-Oh!"
   ],
-  "online_candidates": 373,
+  "online_candidates": 218,
   "products_checked": 80,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
@@ -36,7 +34,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Target",
@@ -45,7 +43,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -54,7 +52,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -63,7 +61,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Kohls",
@@ -72,7 +70,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Lowes",
@@ -81,7 +79,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "GameStop",
@@ -90,7 +88,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Ross",
@@ -99,7 +97,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Burlington",
@@ -108,7 +106,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Five Below",
@@ -117,7 +115,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -126,7 +124,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "CVS",
@@ -135,7 +133,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -144,222 +142,298 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-20T20:16:42.866110+00:00"
+      "checked_at": "2026-12-20T23:49:25.997752+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_200,http_200": 3,
-    "no_explicit_pickup_evidence:http_404,http_404": 58,
-    "product_http_429": 19
+    "no_explicit_pickup_evidence:http_404,http_404": 66,
+    "no_explicit_pickup_evidence:http_200,http_200": 14
   },
   "checks": [
     {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Temporal Forces Elite Trainer Box [Walking Wake] - SV05: Temporal Forces",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Kanata Hondo [BD01-10] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Kanata Hondo [BD01-10] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Liskmon [BD01-03] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Liskmon [BD01-03] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Liskmon [BD01-03] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Liskmon [BD01-03] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Liskmon [BD01-03] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Renamon [BD02-02] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Renamon [BD02-02] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Renamon [BD02-02] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Renamon [BD02-02] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Renamon [BD02-02] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Reptilimon [BD01-05] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Reptilimon [BD01-05] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Reptilimon [BD01-05] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Reptilimon [BD01-05] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Reptilimon [BD01-05] [Starter Deck: Rubeusdramon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Sekkamon [BD02-04] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Sekkamon [BD02-04] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Sekkamon [BD02-04] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Sekkamon [BD02-04] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Sekkamon [BD02-04] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Tenkomon [BD02-03] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Tenkomon [BD02-03] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Tenkomon [BD02-03] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Tenkomon [BD02-03] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Tenkomon [BD02-03] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mighty Meeple",
+      "game": "Digimon",
+      "product": "Valner Dragnogh [BD02-08] [Starter Deck: Yukinamon]",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Twilight Masquerade Booster Box - SV06: Twilight Masquerade",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Twilight Masquerade Elite Trainer Box - SV06: Twilight Masquerade",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
       "game": "Disney Lorcana",
-      "product": "Disney Lorcana TCG: The First Chapter Booster Box - Japanese",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Disney Lorcana: Hyperia City Gift Box - Beast - Hyperia City",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "PixelThat TCG",
-      "game": "Dragon Ball Super",
-      "product": "Dragon Ball Super: Fusion World - Starter Deck EX - The Beat of Ki [FS12]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "30th Celebration Booster Pack - ME: 30th Celebration",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "PixelThat TCG",
-      "game": "Gundam",
-      "product": "Gundam Card Game: Dual Impact Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "30th Celebration Mini Tin [Day Pikachu] - ME: 30th Celebration",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "PixelThat TCG",
-      "game": "Gundam",
-      "product": "Gundam Card Game: Freedom Ascension Booster Box (GD05)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "30th Celebration ex Tin [Sylveon ex] (International Version) - ME: 30th Celebration",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "PixelThat TCG",
-      "game": "Gundam",
-      "product": "Gundam Card Game: Newtype Rising Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive) - SV: Black Bolt",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Delta Reign 3 Pack Blister [Seel] - ME06: Delta Reign",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Mega Evolution Booster Bundle - ME01: Mega Evolution",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir] - ME01: Mega Evolution",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Mega Forces Tin [Mega Dragonite ex] - Miscellaneous Cards & Products",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Perfect Order Pokemon Center Elite Trainer Box - ME03: Perfect Order",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Temporal Forces Booster Pack - SV05: Temporal Forces",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "White Flare Pokemon Center Elite Trainer Box (Exclusive) - SV: White Flare",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Gundam",
       "product": "Gundam Card Game: Starter Deck 01: Heroic Beginnings",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "KAYOU Naruto Earth Scroll Series 3 Collectible Card Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Kayou - Demon Slayer Infinity Castle: Daybreak Collection Booster Box (20 Packs) - Breath Edition Series 1",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Kayou - My Little Pony - Friendship Eternal Cards - Moon Edition 4 Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Kayou - My Little Pony - Friendship Eternal Cards - Moon Edition Collector Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Kayou - My Little Pony Friendship Eternal Cards Collector Box (5 Packs) - Moon Edition",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Kayou My Little Pony Nightmare Nights TCG Booster Box Trading Card Game",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony Discord Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony TCG: Friendship Eternal Cards, Rainbow Edition- Collector Box- 002 (10 Packs)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony TCG: Hearth's Warming Eve - Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony Trading Card Game Collector Box Hearth's Warming Eve",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony Trading Card Game: Hearth's Warming Eve Gift Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "My Little Pony Trading Card Game: Nightmare Night Collector Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "NARUTO Mythos - Set 2 Shinobi Shiren 1st Edition - Booster Pack Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Naruto Kayou Smriti Earth Scroll Pearl Collector Box Sealed English 5 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Kayou",
-      "product": "Naruto Smriti Collectible Cards: Chapter Jin Collector Box Series 4 (5 Packs)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering: Reality Fracture - Collector Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering: Reality Fracture - Secret Lair Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering: Star Trek - Collector Booster Pack",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "One Piece",
-      "product": "One Piece Card Game: 500 Years in the Future - Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "One Piece",
-      "product": "One Piece Card Game: Starter Deck 37: The Desert Princess and the Pirates",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "One Piece",
-      "product": "One Piece Card Game: Starter Deck 38: Baroque Works",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
@@ -373,343 +447,266 @@
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
-      "product": "2026 Pokemon S-Chinese 30th Anniv Futuristic Commemorative Gift Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Pokémon",
-      "product": "Lisia Exclusive Shiny Collection Gift Box Pokémon TCG Chinese 2026",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "PixelThat TCG",
-      "game": "Pokémon",
       "product": "Pokemon Chinese 30th Celebration Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokemon TCG S-Chinese Dragon Return Advance Gift Box Exclusive Rayquaza",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokémon Simplified Chinese 2026 Dragon Boat Festival Gift Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokémon TCG: Delta Reign Booster Bundle",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokémon TCG: Delta Reign Elite Trainer Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Pokémon",
       "product": "Pokémon TCG: Mega Forces Tin",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Riftbound",
       "product": "Riftbound - League of Legends TCG: Origins Booster Display",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Riftbound",
       "product": "Riftbound: League of Legends TCG – Gift of the Rift Bundle",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena Re:ZERO - Starting Life in Another World - Starter Deck",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena TCG: Chainsaw Man Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena TCG: Inuyasha Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena TCG: My Hero Academia Special Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena: Demon Slayer: Kimetsu no Yaiba Starter Deck",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena: HUNTER×HUNTER Starter Deck",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Union Arena",
       "product": "Union Arena: JUJUTSU KAISEN Starter Deck",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Weiß Schwarz",
       "product": "Weiss Schwarz: Azur Lane Vol.2 Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Weiß Schwarz",
       "product": "Weiss Schwarz: Goddess of Victory Nikke Vol.2 Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "PixelThat TCG",
       "game": "Weiß Schwarz",
       "product": "Weiss Schwarz: KONOSUBA - God’s blessing on this wonderful world! Re:Edit - Booster Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
+      "retailer": "The Game Store and More",
       "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Whispers In The Well - Booster Box",
+      "product": "Azurite Sea Booster Pack - Disney Lorcana",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "The Game Store and More",
+      "game": "Disney Lorcana",
+      "product": "Ursula's Return Booster Pack - Disney Lorcana",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game - Digimon Generation Advanced Booster Box (AD-01)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Tarkir Dragonstorm Play Booster Display",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game - Ignition of X Booster Box (BT27)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Universes Beyond - Marvel Spider-Man Gift Bundle",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game - Rubeusdramon Starter Deck",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Universes Beyond - Marvel's Spider-Man Collector Booster Omega Pack",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game - Yukinamon Starter Deck (BD02)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Universes Beyond - Marvel's Spider-Man Play Booster Sleeved Pack",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game: Gift Box - Classic Collection (EX-01)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Universes Beyond- Final Fantasy Play Booster Display",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Card Game: Timeless Bonds Booster Box BT-26",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Magic: The Gathering",
-      "product": "Magic The Gathering TCG: Universes Beyond- Teenage Mutant Ninja Turtles Play Booster Display",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon Gift Box 2022: Draconic Roar",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: 151 SV2A Booster Box",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Digimon",
+      "product": "Digimon: Chivalrous XIII Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Amazing Volt Tackle S4 Booster Box JP",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Archazia's Island Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Chinese Horizons Gem Pack Vol. 1 - Booster Box",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Attack of the Vine! Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Chinese Horizons Gem Pack Vol. 3 - Booster Box",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Hyperia City Gift Box - Beast",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Eevee Heroes s6a - Booster Box JP",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Hyperia City Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Future Flash SV4M Booster Box JP",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Portfolio Bundle",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Gardevoir ex League Battle Deck",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Reign of Jafar Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Lost Abyss S11 Booster Box JP",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Shimmering Skies Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Mega Evolution 01 - Elite Trainer Box (Pokémon Center) [Gardevoir]",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Whispers in the Well Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Mega Evolution 01 - Elite Trainer Box (Pokémon Center) [Lucario]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Mega Evolution 01- Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Mega Evolution 01- Enhanced Booster Display (36 Packs)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Mega Evolution 01- Non-Enhanced Booster Display",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Night Wanderer SV6a Booster Box JP",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Paradigm Trigger S12 Booster Box JP",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet - Paldea Evolved Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 01- Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 08 Surging Sparks - Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 09 Journey Together - Enhanced Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 09 Journey Together- Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 10 Destined Rivals- Booster Bundle",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Wilds Unknown Sleeved Booster Pack",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     }
