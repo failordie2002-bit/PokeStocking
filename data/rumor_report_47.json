@@ -1,40 +1,8 @@
 {
-  "generated_utc": "2026-12-20T20:07:20.271040+00:00",
+  "generated_utc": "2026-12-20T23:37:05.971434+00:00",
   "feeds_attempted": 10,
-  "feeds_succeeded": 0,
+  "feeds_succeeded": 8,
   "feed_errors": [
-    {
-      "source": "Google News: Sam's Club trading cards Virginia restock",
-      "error": "TimeoutError"
-    },
-    {
-      "source": "Google News: Costco trading cards Virginia restock",
-      "error": "HTTPError"
-    },
-    {
-      "source": "Google News: CVS Pokemon packs restock",
-      "error": "TimeoutError"
-    },
-    {
-      "source": "Google News: small independent TCG stores sealed booster restock",
-      "error": "TimeoutError"
-    },
-    {
-      "source": "Google News: new trading card game booster retail availability",
-      "error": "TimeoutError"
-    },
-    {
-      "source": "Google News: TCG specialty shop restock announcements",
-      "error": "TimeoutError"
-    },
-    {
-      "source": "Google News: trading card games new release December 2026",
-      "error": "HTTPError"
-    },
-    {
-      "source": "Google News: sealed TCG booster store allocation December 2026",
-      "error": "HTTPError"
-    },
     {
       "source": "Reddit PKMNTCGDeals",
       "error": "HTTPError"
@@ -44,14 +12,14 @@
       "error": "HTTPError"
     }
   ],
-  "mentions_this_run": 0,
-  "unique_mentions_retained": 69,
+  "mentions_this_run": 29,
+  "unique_mentions_retained": 71,
   "games_observed": {
     "Other / emerging TCG": 23,
-    "Pokémon": 46
+    "Pokémon": 48
   },
   "retailers_observed": {
-    "Unspecified": 57,
+    "Unspecified": 59,
     "Amazon": 7,
     "Walmart": 3,
     "Target": 2
