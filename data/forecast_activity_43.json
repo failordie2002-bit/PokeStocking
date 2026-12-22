@@ -1,8 +1,25 @@
 {
   "version": "43.0",
-  "public_sighting_feed_checked": "2026-12-22T03:23:11.709324+00:00",
-  "social_feed_checked": "2026-12-22T11:34:43.113656+00:00",
+  "public_sighting_feed_checked": "2026-12-22T19:28:13.282382+00:00",
+  "social_feed_checked": "2026-12-22T19:18:25.628792+00:00",
   "events": [
+    {
+      "id": "sighting:82bc42cdc3632208519f8ad0",
+      "kind": "community_sighting",
+      "title": "Reported near store Delta Reign Sleeved Booster Pack Posted from the store",
+      "retailer": "Best Buy",
+      "game": "Pokemon",
+      "city": "Knightdale",
+      "state": "NC",
+      "lat": 35.7963723,
+      "lon": -78.5030107,
+      "reported_at": "2026-12-22T18:28:13.282382+00:00",
+      "source_url": "https://restockd.app/pokemon-in-store?retailer=best-buy",
+      "store_id": "store-5098",
+      "store_match_verified": false,
+      "stock_verified_now": false,
+      "location_precision": "approximate_city"
+    },
     {
       "id": "sighting:b2af9638c1981e9a35ac3436",
       "kind": "community_sighting",
@@ -6532,7 +6549,7 @@
       "location_precision": "approximate_city"
     }
   ],
-  "community_sighting_count": 384,
+  "community_sighting_count": 385,
   "location_tagged_social_leads": 0,
   "note": "City locations are approximate; social posts and sightings do not prove shelf stock. Only repeated verified exact-store reports support weekday watch patterns."
 }
