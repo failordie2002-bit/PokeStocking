@@ -1,6 +1,6 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-21T18:11:26.048322+00:00",
+  "checked_at": "2026-12-22T02:22:56.010822+00:00",
   "api_keys_required": false,
   "games": [
     "Digimon",
@@ -28,7 +28,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Target",
@@ -37,7 +37,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -46,7 +46,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -55,7 +55,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Kohls",
@@ -64,7 +64,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Lowes",
@@ -73,7 +73,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "GameStop",
@@ -82,7 +82,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Ross",
@@ -91,7 +91,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Burlington",
@@ -100,7 +100,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Five Below",
@@ -109,7 +109,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -118,7 +118,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "CVS",
@@ -127,7 +127,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -136,12 +136,14 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-21T18:11:26.048322+00:00"
+      "checked_at": "2026-12-22T02:22:56.010822+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 43,
-    "no_explicit_pickup_evidence:http_200,http_200": 15
+    "no_explicit_pickup_evidence:http_404,http_404": 39,
+    "no_explicit_pickup_evidence:http_200,http_200": 15,
+    "no_explicit_pickup_evidence:http_429,http_404": 1,
+    "product_http_429": 3
   },
   "checks": [
     {
@@ -526,28 +528,28 @@
       "retailer": "Triangle Area Trading Cards",
       "game": "Magic: The Gathering",
       "product": "Magic: The Gathering - Star Trek Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "One Piece",
       "product": "One Piece Card Game - Starter Deck 37 The Desert Princess and the Pirates",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "One Piece",
       "product": "One Piece Card Game - Starter Deck 38 Baroque Works",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
       "game": "Pokémon",
       "product": "Pokemon - 30th Celebration Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "result": "product_http_429",
       "observations": 0
     }
   ],
