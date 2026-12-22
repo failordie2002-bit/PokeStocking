@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-21T20:14:07.314814+00:00",
+  "generated_at": "2026-12-22T17:58:14.633436+00:00",
   "forecasts": [
+    {
+      "store_id": "store-3903",
+      "retailer": "Target",
+      "city": "Middle River",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-22",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
+    {
+      "store_id": "store-3067",
+      "retailer": "Walmart",
+      "city": "Fairmont",
+      "state": "WV",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-21",
+      "observation_count": 10,
+      "forecast_type": "historical_estimate",
+      "confidence": "medium",
+      "earliest_date": "2026-12-22",
+      "latest_date": "2026-12-30",
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-4949",
+      "retailer": "Best Buy",
+      "city": "Cary",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-21",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=best-buy"
+      ]
+    },
+    {
+      "store_id": "store-7093",
+      "retailer": "Target",
+      "city": "Gastonia",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-21",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
+    {
+      "store_id": "store-4462",
+      "retailer": "Walmart",
+      "city": "Waldorf",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-21",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
     {
       "store_id": "store-5150",
       "retailer": "Best Buy",
@@ -319,22 +399,6 @@
       "latest_date": null,
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=best-buy"
-      ]
-    },
-    {
-      "store_id": "store-3067",
-      "retailer": "Walmart",
-      "city": "Fairmont",
-      "state": "WV",
-      "game": "pokemon",
-      "last_observed_date": "2026-12-14",
-      "observation_count": 9,
-      "forecast_type": "historical_estimate",
-      "confidence": "medium",
-      "earliest_date": "2026-12-19",
-      "latest_date": "2026-12-25",
-      "source_urls": [
-        "https://restockd.app/pokemon-in-store?retailer=walmart"
       ]
     },
     {
