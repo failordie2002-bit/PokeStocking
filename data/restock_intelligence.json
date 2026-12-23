@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-22T17:58:14.633436+00:00",
+  "generated_at": "2026-12-23T17:53:44.729362+00:00",
   "forecasts": [
+    {
+      "store_id": "store-3513",
+      "retailer": "Target",
+      "city": "Towson",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-22",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=target"
+      ]
+    },
+    {
+      "store_id": "store-5098",
+      "retailer": "Best Buy",
+      "city": "Knightdale",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-22",
+      "observation_count": 2,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=best-buy"
+      ]
+    },
     {
       "store_id": "store-3903",
       "retailer": "Target",
@@ -207,22 +239,6 @@
       "latest_date": null,
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=walmart"
-      ]
-    },
-    {
-      "store_id": "store-5098",
-      "retailer": "Best Buy",
-      "city": "Knightdale",
-      "state": "NC",
-      "game": "pokemon",
-      "last_observed_date": "2026-12-19",
-      "observation_count": 1,
-      "forecast_type": "insufficient_evidence",
-      "confidence": "insufficient",
-      "earliest_date": null,
-      "latest_date": null,
-      "source_urls": [
-        "https://restockd.app/pokemon-in-store?retailer=best-buy"
       ]
     },
     {
@@ -891,8 +907,8 @@
       "observation_count": 5,
       "forecast_type": "historical_estimate",
       "confidence": "medium",
-      "earliest_date": "2026-12-20",
-      "latest_date": "2026-12-24",
+      "earliest_date": "2026-12-24",
+      "latest_date": "2026-12-28",
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=target"
       ]
