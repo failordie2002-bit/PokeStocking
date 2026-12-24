@@ -1,6 +1,6 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-24T00:46:53.319408+00:00",
+  "checked_at": "2026-12-24T11:55:19.552827+00:00",
   "api_keys_required": false,
   "games": [
     "Cardfight!! Vanguard",
@@ -33,7 +33,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Target",
@@ -42,7 +42,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -51,7 +51,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -60,7 +60,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Kohls",
@@ -69,7 +69,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Lowes",
@@ -78,7 +78,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "GameStop",
@@ -87,7 +87,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Ross",
@@ -96,7 +96,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Burlington",
@@ -105,7 +105,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Five Below",
@@ -114,7 +114,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -123,7 +123,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "CVS",
@@ -132,7 +132,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -141,573 +141,574 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-24T00:46:53.319408+00:00"
+      "checked_at": "2026-12-24T11:55:19.552827+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_200,http_200": 37,
-    "no_explicit_pickup_evidence:http_404,http_404": 29,
-    "product_http_429": 14
+    "no_explicit_pickup_evidence:http_404,http_404": 33,
+    "product_http_429": 30,
+    "no_explicit_pickup_evidence:http_429,http_404": 12,
+    "no_explicit_pickup_evidence:http_200,http_200": 5
   },
   "checks": [
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Union Arena",
-      "product": "Union Arena: HUNTERXHUNTER Starter Deck",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Union Arena",
-      "product": "Union Arena: Sword Art Online Starter Deck",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Weiß Schwarz",
-      "product": "Weiss Schwarz TCG: Avatar the Last Airbender Trial Deck+",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Weiß Schwarz",
-      "product": "Weiss Schwarz TCG: Azur Lane Vol.2 Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Weiß Schwarz",
-      "product": "Weiss Schwarz TCG: Hatsune Miku COLORFUL STAGE Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Weiß Schwarz",
-      "product": "Weiss Schwarz TCG: Hatsune Miku COLORFUL STAGE Trial Deck (Variants)",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Weiß Schwarz",
-      "product": "Weiss Schwarz TCG: Star Wars Booster Box (Japanese) (SEALED CASE - 18 BOXES)",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Mamba Collectibles",
-      "game": "Cardfight!! Vanguard",
-      "product": "Cardfight Vanguard Onslaught of Dragon Souls Blister",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - 30th Celebration Mini Tin",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mamba Collectibles",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana Rise of The Floodborn Starter Deck Amber & Sapphire",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - 30th Celebration Pokemon Center Elite Trainer Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mamba Collectibles",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana Rise of The Floodborn Starter Deck Amethyst & Steel",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - 151 Gengar Vol 3 Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mamba Collectibles",
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - 151 Hope Slim Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - 151 Puzzle Fridge Magnet Sealed Box with 1 Slim Pack",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - 2026 Lunar New Year Gift Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Collect 151 Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Bulbasaur)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Charmander)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Squirtle)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Fusion Strike Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Gem 2 Evolutions Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Gem Pack Badge Set Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Gem Pack Badge Set Booster Pack",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Gem Volume 3 Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Gem Volume 5 Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Reward Turn Gholdengo CSV4C Jumbo Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Reward Turn Gholdengo CSV4C Jumbo Booster Pack",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Reward Turn Gholdengo CSV4C Slim Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Scarlet & Violet Starter Gift Box Blastoise Edition",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Scarlet & Violet Starter Gift Box Charizard Edition",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Chinese - Scarlet & Violet Starter Gift Box Venusaur Edition",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Delta Reign Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Delta Reign Booster Bundle",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Delta Reign Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - 151 Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Alter Genesis Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Ancient Roar Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Battle Partners Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Black Bolt Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Clay Burst Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Crimson Haze Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Cyber Judge Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Dark Order Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Eevee Heroes Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Future Flash Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Glory of Team Rocket Attache Case Set (With Booster Box)",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Glory of Team Rocket Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Heat Wave Arena Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Incandescent Arcana Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Inferno X Booster Box (M2)",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Infinity Zone Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Jet-Black Spirit Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Lost Abyss Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Mega Brave Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Mega Dream ex Booster Box (M2A)",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Mega Symphonia Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Ninja Spinner Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Paradigm Trigger Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Paradise Dragona Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Peerless Fighters Master Booster Box (SV5a)",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Pokemon GO Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Raging Surf Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Ruler of the Black Flame Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Shiny Star V Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Shiny Treasure EX High Class Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Silver Lance Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Skyscraper Perfection Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Snow Hazard Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Stellar Miracle Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Super Electric Breaker Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Terastal Fest ex Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Time Gazer Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Transformation Mask Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Triplet Beat Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - VMAX Climax Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - VSTAR Universe Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Violet ex Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - White Flare Booster Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon - Japanese - Wild Force Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
+      "game": "Pokémon",
+      "product": "Pokemon 2026 Dragon Boat Festival Gift Box",
+      "result": "product_http_429",
+      "observations": 0
+    },
+    {
+      "retailer": "Triangle Area Trading Cards",
       "game": "Star Wars: Unlimited",
-      "product": "2024 Disney Star Wars Unlimited Shadows of the Galaxy Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Star Wars Unlimited: Homeworlds Booster Box",
+      "result": "product_http_429",
       "observations": 0
     },
     {
-      "retailer": "Mamba Collectibles",
+      "retailer": "Triangle Area Trading Cards",
       "game": "Star Wars: Unlimited",
-      "product": "2024 Star Wars Unlimited Twilight of the Republic Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Alternate Art) (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Alternate Art) (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Alternate Art) (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card (Gold) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "DON!! Card [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Archazia's Island Booster Box - Archazia's Island",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Archazia's Island Booster Pack - Archazia's Island",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Archazia's Island Gift Box - Archazia's Island",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Archazia's Island Starter Deck (Amethyst & Steel) - Archazia's Island",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Archazia's Island Starter Deck (Ruby & Sapphire) - Archazia's Island",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Azurite Sea Booster Box - Azurite Sea",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Azurite Sea Booster Pack - Azurite Sea",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Azurite Sea Starter Deck (Amber & Ruby) - Azurite Sea",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire) - Azurite Sea",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Hyperia City Gift Box - Beast - Hyperia City",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Into the Inklands Booster Box - Into the Inklands",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Into the Inklands Booster Pack - Into the Inklands",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Into the Inklands Starter Deck (Amber & Emerald) - Into the Inklands",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Into the Inklands Starter Deck (Ruby & Sapphire) - Into the Inklands",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Reign of Jafar Booster Box - Reign of Jafar",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Rise of the Floodborn Starter Deck (Amber & Sapphire) - Rise of the Floodborn",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel) - Rise of the Floodborn",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Shimmering Skies Booster Box - Shimmering Skies",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Shimmering Skies Booster Pack - Shimmering Skies",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Shimmering Skies Starter Deck (Amethyst & Ruby) - Shimmering Skies",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Shimmering Skies Starter Deck (Emerald & Steel) - Shimmering Skies",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Ursula's Return Booster Box - Ursula's Return",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Ursula's Return Booster Pack - Ursula's Return",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Ursula's Return Starter Deck (Amber & Amethyst) - Ursula's Return",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Ursula's Return Starter Deck (Sapphire & Steel) - Ursula's Return",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "30th Celebration Battle Deck [Espeon ex] - ME: 30th Celebration",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "30th Celebration Battle Deck [Umbreon ex] - ME: 30th Celebration",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "30th Celebration Booster Pack - ME: 30th Celebration",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "30th Celebration Mini Tin [Day Pikachu] - ME: 30th Celebration",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "30th Celebration ex Tin [Sylveon ex] (International Version) - ME: 30th Celebration",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive) - ME: Ascended Heroes",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive) - SV: Black Bolt",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Celebrations Mini Tin [Kanto] - Celebrations",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Mega Evolution Booster Bundle - ME01: Mega Evolution",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir] - ME01: Mega Evolution",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Mega Forces Tin [Mega Dragonite ex] - Miscellaneous Cards & Products",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Perfect Order Pokemon Center Elite Trainer Box - ME03: Perfect Order",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Pokemon McDonalds 25th anniversary booster pack",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Pokémon V Battle Deck Bundle [Deoxys V / Zeraora V]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Pokémon V Battle Deck Bundle [Mewtwo V/Melmetal V]",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Temporal Forces Booster Pack - SV05: Temporal Forces",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Temporal Forces Elite Trainer Box - SV05: Temporal Forces",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Temporal Forces Elite Trainer Box [Walking Wake] - SV05: Temporal Forces",
-      "result": "product_http_429",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "White Flare Pokemon Center Elite Trainer Box (Exclusive) - SV: White Flare",
-      "result": "product_http_429",
+      "product": "Star Wars Unlimited: Homeworlds Carbonite Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
       "retailer": "Triangle Area Trading Cards",
-      "game": "Digimon",
-      "product": "Digimon Gift Box 2022: Draconic Roar",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz - Rascal Does Not Dream of Santa Claus Booster Box",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana Hyperia City Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Gundam",
-      "product": "Gundam Card Game - Stardust Trails Booster Box Pack (GD06)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Kayou",
-      "product": "Naruto-Smriti: Collectible Cards Earth Scroll Pearl Edition - Collector Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Twenty Sided Store",
       "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering - Reality Fracture Collector Booster Box",
+      "product": "MTG Booster Pack Collector Final Fantasy (FIN)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Valentino Card Shop",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Attack of the Vine! Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Valentino Card Shop",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana: Whispers in the Well Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Valentino Card Shop",
+      "game": "Final Fantasy TCG",
+      "product": "FINAL FANTASY - Gift Bundle",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Valentino Card Shop",
+      "game": "Final Fantasy TCG",
+      "product": "FINAL FANTASY - Play Booster Display",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Valentino Card Shop",
       "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering - Reality Fracture Play Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering - Star Trek Collector Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering - Star Trek Play Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Pokémon",
-      "product": "Pokemon - 2026 Mid-Autumn Moon Festival Gift Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Pokémon",
-      "product": "Pokemon - 30th Celebration Battle Deck",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Pokémon",
-      "product": "Pokemon - 30th Celebration Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Magic: The Gathering Foundations - Play Booster Display",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     }
   ],
