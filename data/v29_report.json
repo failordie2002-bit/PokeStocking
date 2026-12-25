@@ -1,21 +1,17 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-25T06:58:18.695900+00:00",
+  "checked_at": "2026-12-25T15:57:36.774250+00:00",
   "api_keys_required": false,
   "games": [
     "Cardfight!! Vanguard",
-    "Digimon",
     "Disney Lorcana",
-    "Kayou",
     "Magic: The Gathering",
     "One Piece",
     "Pokémon",
-    "Star Wars: Unlimited",
-    "Union Arena",
-    "Weiß Schwarz"
+    "Star Wars: Unlimited"
   ],
-  "online_candidates": 162,
-  "products_checked": 80,
+  "online_candidates": 60,
+  "products_checked": 60,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
   "pickup_unavailable": 0,
@@ -28,7 +24,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Target",
@@ -37,7 +33,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -46,7 +42,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -55,7 +51,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Kohls",
@@ -64,7 +60,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Lowes",
@@ -73,7 +69,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "GameStop",
@@ -82,7 +78,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Ross",
@@ -91,7 +87,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Burlington",
@@ -100,7 +96,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Five Below",
@@ -109,7 +105,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -118,7 +114,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "CVS",
@@ -127,7 +123,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -136,202 +132,61 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-25T06:58:18.695900+00:00"
+      "checked_at": "2026-12-25T15:57:36.774250+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_200,http_200": 27,
-    "no_explicit_pickup_evidence:http_404,http_404": 40,
-    "product_http_429": 11,
-    "no_explicit_pickup_evidence:http_429,http_404": 2
+    "no_explicit_pickup_evidence:http_200,http_200": 14,
+    "no_explicit_pickup_evidence:http_404,http_404": 35,
+    "product_http_429": 11
   },
   "checks": [
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Perfect Order Booster Box - ME03: Perfect Order",
+      "product": "Chaos Rising Booster Box - ME04: Chaos Rising",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Perfect Order Booster Pack - ME03: Perfect Order",
+      "product": "Chaos Rising Booster Bundle - ME04: Chaos Rising",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Phantasmal Flames 3 Pack Blister [Sneasel] - ME02: Phantasmal Flames",
+      "product": "Chaos Rising Booster Pack - ME04: Chaos Rising",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Phantasmal Flames Elite Trainer Box - ME02: Phantasmal Flames",
+      "product": "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth) - Miscellaneous Cards & Products",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Prismatic Evolutions Booster Pack - SV: Prismatic Evolutions",
+      "product": "Crown Zenith Elite Trainer Box - SWSH: Crown Zenith",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive) - SV: Prismatic Evolutions",
+      "product": "Destined Rivals Booster Pack - SV10: Destined Rivals",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
       "retailer": "On Deck",
       "game": "Pokémon",
-      "product": "Sam's Club 151 (4 Mini Tins + 4 Promo Cards Bundle) - SV: Scarlet & Violet 151",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive) - SV08: Surging Sparks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "On Deck",
-      "game": "Pokémon",
-      "product": "White Flare Booster Pack - SV: White Flare",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Compleat Strategist",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering 2015 Core Set Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Compleat Strategist",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering Born of the Gods - Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Compleat Strategist",
-      "game": "Magic: The Gathering",
-      "product": "Magic: The Gathering Teenage Mutant Ninja Turtles Pizza Bundle",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Compleat Strategist",
-      "game": "Magic: The Gathering",
-      "product": "Magic: the Gathering Core Set 2020 - Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Compleat Strategist",
-      "game": "Magic: The Gathering",
-      "product": "Magic: the Gathering Ravnica Allegiance - Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Rise of the Floodborn Booster Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Rise of the Floodborn Starter Deck (Amber & Sapphire) - Rise of the Floodborn (2)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel) - Rise of the Floodborn (2)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: The First Chapter Booster Box - The First Chapter",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: The First Chapter TCG Starter Deck Amber & Amethyst",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: The First Chapter TCG Starter Deck Ruby & Emerald",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Disney Lorcana",
-      "product": "Disney Lorcana: The First Chapter TCG Starter Deck Sapphire & Steel",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "The Eternal Forge",
-      "game": "Pokémon",
-      "product": "Pokémon TCG: Scarlet & Violet 04 Paradox Rift- Booster Display 36 Packs",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Pokémon",
-      "product": "Battle Decks",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Waterloo Games",
-      "game": "Pokémon",
-      "product": "Battle Decks",
+      "product": "Destined Rivals Elite Trainer Box - SV10: Destined Rivals",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
@@ -360,13 +215,6 @@
       "retailer": "Bleecker Trading",
       "game": "One Piece",
       "product": "One Piece: Royal Blood Booster Box (OP10)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Bleecker Trading",
-      "game": "Pokémon",
-      "product": "Pokemon Chinese: 5th Anniversary Gift Box (Exclusive Pikachu Promo)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
@@ -423,13 +271,6 @@
       "retailer": "Bleecker Trading",
       "game": "Pokémon",
       "product": "Pokemon: Celebrations 25th Anniversary Pokemon Center Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Bleecker Trading",
-      "game": "Pokémon",
-      "product": "Pokemon: Crown Zenith Morpeko V Union Collection Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
@@ -506,21 +347,7 @@
     {
       "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon: Paldean Fates Booster Bundle",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Bleecker Trading",
-      "game": "Pokémon",
       "product": "Pokemon: Paldean Fates Pokemon Center Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
-      "observations": 0
-    },
-    {
-      "retailer": "Bleecker Trading",
-      "game": "Pokémon",
-      "product": "Pokemon: Paradox Rift Booster Bundle",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
@@ -563,14 +390,14 @@
       "retailer": "Bleecker Trading",
       "game": "Pokémon",
       "product": "Pokemon: Prismatic Evolutions Pokemon Center Elite Trainer Box",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Bleecker Trading",
       "game": "Pokémon",
       "product": "Pokemon: Rebel Clash Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
@@ -633,7 +460,7 @@
       "retailer": "Bleecker Trading",
       "game": "Pokémon",
       "product": "Pokemon: Twilight Masquerade Pokemon Center Elite Trainer Box",
-      "result": "no_explicit_pickup_evidence:http_429,http_404",
+      "result": "product_http_429",
       "observations": 0
     },
     {
@@ -651,58 +478,86 @@
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Amethyst Mandala Advanced Starter Deck",
+      "retailer": "Mamba Collectibles",
+      "game": "Cardfight!! Vanguard",
+      "product": "Cardfight Vanguard Onslaught of Dragon Souls Blister",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mamba Collectibles",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Rise of The Floodborn Starter Deck Amber & Sapphire",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mamba Collectibles",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana Rise of The Floodborn Starter Deck Amethyst & Steel",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mamba Collectibles",
+      "game": "Star Wars: Unlimited",
+      "product": "2024 Disney Star Wars Unlimited Shadows of the Galaxy Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Mamba Collectibles",
+      "game": "Star Wars: Unlimited",
+      "product": "2024 Star Wars Unlimited Twilight of the Republic Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "151 Booster Pack - SV: Scarlet & Violet 151",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Cyber Eden Booster Box",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "30th Celebration Elite Trainer Box - ME: 30th Celebration",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Extra Booster: Versus Monsters Booster Box (EX09)",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Ascended Heroes Booster Bundle - ME: Ascended Heroes",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Hackers' Slumber Booster Box",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Ascended Heroes Booster Pack - ME: Ascended Heroes",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Hero of Hope Starter Deck",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Ascended Heroes Tin [Mega Emboar ex] - ME: Ascended Heroes",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Protector of Light Starter Deck",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Black Bolt Booster Pack - SV: Black Bolt",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: Sinister Order Booster Box (EX-10)",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
-      "observations": 0
-    },
-    {
-      "retailer": "Hydropump Pokeshop",
-      "game": "Digimon",
-      "product": "Digimon TCG: World Convergence Booster Box",
+      "retailer": "On Deck",
+      "game": "Pokémon",
+      "product": "Chaos Rising 3-Pack Blister [Charmeleon] - ME04: Chaos Rising",
       "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     }
