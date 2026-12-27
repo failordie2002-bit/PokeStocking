@@ -1,8 +1,16 @@
 {
-  "generated_utc": "2026-12-26T23:41:55.627743+00:00",
+  "generated_utc": "2026-12-27T05:50:57.472780+00:00",
   "feeds_attempted": 10,
-  "feeds_succeeded": 8,
+  "feeds_succeeded": 6,
   "feed_errors": [
+    {
+      "source": "Google News: Pokemon TCG restock Charlottesville Virginia",
+      "error": "HTTPError"
+    },
+    {
+      "source": "Google News: Lorcana booster restock stores",
+      "error": "HTTPError"
+    },
     {
       "source": "Reddit PKMNTCGDeals",
       "error": "HTTPError"
@@ -12,10 +20,10 @@
       "error": "HTTPError"
     }
   ],
-  "mentions_this_run": 23,
-  "unique_mentions_retained": 65,
+  "mentions_this_run": 6,
+  "unique_mentions_retained": 64,
   "games_observed": {
-    "Pokémon": 43,
+    "Pokémon": 42,
     "Naruto": 1,
     "Other / emerging TCG": 20,
     "Magic: The Gathering": 1
@@ -24,7 +32,7 @@
     "Unspecified": 51,
     "Amazon": 9,
     "Walmart": 3,
-    "Target": 2
+    "Target": 1
   },
   "local_explicit_mentions": 0,
   "status": "Research complete; public mentions only"
