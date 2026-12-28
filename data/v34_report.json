@@ -1,36 +1,36 @@
 {
   "version": "34",
-  "checked_at": "2026-12-28T02:14:08.892639+00:00",
+  "checked_at": "2026-12-28T22:44:16.095017+00:00",
   "source_results": {
     "Walmart": {
       "http_status": 200,
-      "bytes": 452414,
+      "bytes": 455258,
       "table_rows": 25,
       "parsed": 25,
       "unparsed": 0
     },
     "Target": {
       "http_status": 200,
-      "bytes": 449305,
+      "bytes": 451882,
       "table_rows": 25,
       "parsed": 25,
       "unparsed": 0
     },
     "Best Buy": {
       "http_status": 200,
-      "bytes": 442174,
+      "bytes": 444909,
       "table_rows": 25,
       "parsed": 25,
       "unparsed": 0
     }
   },
-  "new_reports": 32,
-  "total_reports_retained": 4293,
-  "matched_store_reports": 184,
-  "unmatched_reports": 4109,
-  "provisional_store_matches": 184,
+  "new_reports": 64,
+  "total_reports_retained": 4357,
+  "matched_store_reports": 187,
+  "unmatched_reports": 4170,
+  "provisional_store_matches": 187,
   "verified_store_matches": 0,
-  "store_game_pairs_with_evidence": 83,
+  "store_game_pairs_with_evidence": 84,
   "notes": [
     "Community shelf sightings are not shipment confirmations.",
     "Relative timestamps are approximate; do not treat as precise shipment dates.",
