@@ -1,49 +1,13 @@
 {
   "version": "11.2",
-  "checked_at": "2026-12-28T05:44:03.044209+00:00",
-  "total_store_records": 8059,
-  "candidate_retailer_websites": 126,
+  "checked_at": "2026-12-28T16:03:31.278761+00:00",
+  "total_store_records": 11317,
+  "candidate_retailer_websites": 166,
   "checked_this_run": 30,
   "new_retailers_registered": 0,
   "total_registered_retailers": 22,
-  "next_cursor": 87,
+  "next_cursor": 117,
   "checks": [
-    {
-      "name": "Atomic Empire",
-      "host": "www.atomicempire.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.atomicempire.com/products.json?limit=250"
-    },
-    {
-      "name": "Bennys Card Vault",
-      "host": "www.bennyscardvault.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bennyscardvault.com/products.json?limit=250"
-    },
-    {
-      "name": "Black Mountain Game Works",
-      "host": "www.bhgameworksco.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bhgameworksco.com/products.json?limit=250"
-    },
-    {
-      "name": "Bitfrost",
-      "host": "www.bifrostgamesnyc.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.bifrostgamesnyc.com/products.json?limit=250"
-    },
-    {
-      "name": "Billy Reagan Collectibles",
-      "host": "www.billyreagancollectibles.com",
-      "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.billyreagancollectibles.com/products.json?limit=250"
-    },
-    {
-      "name": "Build-A-Bear Workshop",
-      "host": "www.buildabear.com",
-      "status": "error",
-      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.buildabear.com/products.json?limit=250"
-    },
     {
       "name": "The Carcosa Club",
       "host": "www.carcosaclub.com",
@@ -85,13 +49,19 @@
       "name": "Curiosity Video Games & More",
       "host": "www.curiosityvideogames.com",
       "status": "error",
-      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.curiosityvideogames.com/products.json?limit=250"
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.curiosityvideogames.com/products.json?limit=250"
     },
     {
       "name": "DAD'S C.A.T.S.",
       "host": "www.dadscats.com",
       "status": "error",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.dadscats.com/products.json?limit=250"
+    },
+    {
+      "name": "Deal Me In Games",
+      "host": "www.dealmeingames.com",
+      "status": "error",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.dealmeingames.com/products.json?limit=250"
     },
     {
       "name": "East Coast Airsoft",
@@ -104,6 +74,12 @@
       "host": "www.eggcellentmtoys.com",
       "status": "error",
       "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.eggcellentmtoys.com/products.json?limit=250"
+    },
+    {
+      "name": "Lizzy's Toy Box",
+      "host": "www.etsy.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.etsy.com/products.json?limit=250"
     },
     {
       "name": "Franklin's Toys",
@@ -143,7 +119,7 @@
       "name": "Game Theory",
       "host": "www.gametheorystore.com",
       "status": "error",
-      "reason": "ValueError: Redirect not followed"
+      "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.gametheorystore.com', port=443): Max retries exceeded with url: /products.json?limit=250 (Caused by "
     },
     {
       "name": "Gaming Giant",
@@ -154,6 +130,12 @@
       "host": "www.gamingundergroundllc.com",
       "status": "error",
       "reason": "HTTPError: 410 Client Error: Gone for url: https://www.gamingundergroundllc.com/products.json?limit=250"
+    },
+    {
+      "name": "Generations Toy Store",
+      "host": "www.generationsonmain.com",
+      "status": "error",
+      "reason": "ValueError: Redirect not followed"
     },
     {
       "name": "Get Some Game",
@@ -180,6 +162,21 @@
       "examples": []
     },
     {
+      "name": "Go! Games & Toys",
+      "host": "www.gotoysandgames.com",
+      "status": "error",
+      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "name": "Growing Tree Toys",
+      "host": "www.growingtreetoys.com",
+      "status": "not_eligible",
+      "supported": false,
+      "feed_products": 250,
+      "matching_products": 0,
+      "examples": []
+    },
+    {
       "name": "Hex & Co",
       "host": "www.hexnyc.com",
       "status": "error",
@@ -196,6 +193,12 @@
       "host": "www.hobbytown.com",
       "status": "error",
       "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.hobbytown.com/products.json?limit=250"
+    },
+    {
+      "name": "Hobby Works",
+      "host": "www.hobbyworks.com",
+      "status": "error",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.hobbyworks.com/products.json?limit=250"
     }
   ],
   "inventory_scope": "online_only",
