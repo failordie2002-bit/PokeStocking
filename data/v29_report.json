@@ -1,12 +1,27 @@
 {
   "version": "29.0",
-  "checked_at": "2026-12-28T19:24:43.470969+00:00",
+  "checked_at": "2026-12-29T03:12:14.889148+00:00",
   "api_keys_required": false,
   "games": [
-    "One Piece"
+    "Battle Spirits Saga",
+    "Cardfight!! Vanguard",
+    "Digimon",
+    "Disney Lorcana",
+    "Dragon Ball Super",
+    "Flesh and Blood",
+    "Gundam",
+    "Kayou",
+    "Magic: The Gathering",
+    "One Piece",
+    "Pokémon",
+    "Riftbound",
+    "Sorcery: Contested Realm",
+    "Union Arena",
+    "Weiß Schwarz",
+    "Yu-Gi-Oh!"
   ],
-  "online_candidates": 60,
-  "products_checked": 60,
+  "online_candidates": 295,
+  "products_checked": 80,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
   "pickup_unavailable": 0,
@@ -19,7 +34,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Target",
@@ -28,7 +43,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -37,7 +52,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -46,7 +61,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Kohls",
@@ -55,7 +70,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Lowes",
@@ -64,7 +79,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "GameStop",
@@ -73,7 +88,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Ross",
@@ -82,7 +97,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Burlington",
@@ -91,7 +106,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Five Below",
@@ -100,7 +115,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -109,7 +124,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "CVS",
@@ -118,7 +133,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -127,152 +142,296 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2026-12-28T19:24:43.470969+00:00"
+      "checked_at": "2026-12-29T03:12:14.889148+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 30,
-    "product_http_429": 30
+    "no_explicit_pickup_evidence:http_404,http_404": 33,
+    "no_explicit_pickup_evidence:http_200,http_200": 18,
+    "product_http_301": 19,
+    "product_http_404": 1,
+    "no_explicit_pickup_evidence:http_429,http_404": 1,
+    "product_http_429": 8
   },
   "checks": [
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Special Hollow [Extra Booster: One Piece Heroines Edition Vol. 2]",
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Phantom Revenge Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Sugar (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Power of the Elements Unlimited Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Sugar (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Battle Spirits Saga",
+      "product": "Battle Spirits Saga - Dawn of History Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Sugar (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Battle Spirits Saga",
+      "product": "Battle Spirits Saga - False Gods Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Sugar (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Cardfight!! Vanguard",
+      "product": "Cardfight!! Vanguard: Dimensional Transcendence Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Sugar (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Cardfight!! Vanguard",
+      "product": "Cardfight!! Vanguard: Fated Clash Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Cardfight!! Vanguard",
+      "product": "Cardfight!! Vanguard: Knights of Rebirth Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Disney Lorcana",
+      "product": "Lorcana: Floodborn Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Magic: The Gathering",
+      "product": "Magic the Gathering: March of the Machines Epilogue Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Magic: The Gathering",
+      "product": "Magic the Gathering: Murders at Karlov Manor Play Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Curio Cavern",
       "game": "One Piece",
-      "product": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "ONE PIECE TCG Starter Deck",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju (SP) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Sorcery: Contested Realm",
+      "product": "Sorcery: Contested Realm Beta Starter Decks",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju (SP) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz 30th Anniversary Trial Deck: Dengeki Bunko [English Edition]",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju (SP) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz: Avatar the Last Airbender Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju (SP) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Curio Cavern",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz: That Time I Got Reincarnated as a Slime Booster Box",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Vinsmoke Reiju (SP) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Games and Stuff",
+      "game": "Flesh and Blood",
+      "product": "FLESH AND BLOOD SUPER SLAM BOOSTER BOX",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Yamato (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Games and Stuff",
+      "game": "Magic: The Gathering",
+      "product": "MAGIC THE GATHERING MARVEL SUPER HEROES JUMPSTART BOOSTER BOX",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Yamato (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Games and Stuff",
+      "game": "Magic: The Gathering",
+      "product": "MAGIC THE GATHERING MARVEL SUPER HEROES JUMPSTART BOOSTER PACK",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
-      "game": "One Piece",
-      "product": "Yamato (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "retailer": "Games and Stuff",
+      "game": "Magic: The Gathering",
+      "product": "MAGIC THE GATHERING MARVEL SUPER HEROES PLAY BOOSTER BOX",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
       "observations": 0
     },
     {
-      "retailer": "Mighty Meeple",
+      "retailer": "Games and Stuff",
+      "game": "Magic: The Gathering",
+      "product": "MAGIC THE GATHERING TEENAGE MUTANT NINJA TURTLES BUNDLE",
+      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Battle Spirits Saga",
+      "product": "Battle Spirits Saga - Inverted World Chronicle - Generational Link Booster Display Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Battle Spirits Saga",
+      "product": "Battle Spirits Saga - Inverted World Chronicle - Generational Link Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Digimon",
+      "product": "Digimon Card Game - Chains of Liberation (EX08) Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana TCG - Azurite Sea Booster Display Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana TCG - Azurite Sea Starter Deck - Amber & Ruby",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Disney Lorcana",
+      "product": "Disney Lorcana TCG - Azurite Sea Starter Deck - Emerald & Sapphire",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Dragon Ball Super",
+      "product": "Dragon Ball Super Card Game - Fusion World - New Adventure (FB05) Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Aetherdrift Collector Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Aetherdrift Play Booster Display Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Aetherdrift Play Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Commander Legends: Battle for Baldur's Gate Set Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Innistrad Remastered Collector Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Innistrad Remastered Play Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Jumpstart 2022 Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
       "game": "One Piece",
-      "product": "Yamato (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "One Piece Card Game - Emperors in the New World Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Union Arena",
+      "product": "Union Arena TCG - Code Geass Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Union Arena",
+      "product": "Union Arena TCG - Demon Slayer: Kimetsu no Yaiba Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Union Arena",
+      "product": "Union Arena TCG - Jujutsu Kaisen Starter Deck",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz TCG - Macross Delta Premium Booster Display Box",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "My Little Pony-Friendship Eternal Cards-Fun Moments Edition-Card Album Collector Box-004",
+      "result": "product_http_404",
       "observations": 0
     },
     {
@@ -349,154 +508,154 @@
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nico Robin (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nojiko (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nojiko (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nojiko (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nojiko (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Nojiko (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (OP14-033) (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (OP14-033) (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (OP14-033) (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (OP14-033) (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Perona (OP14-033) (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Rebecca (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Rebecca (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Rebecca (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Rebecca (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Rebecca (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
       "retailer": "Mighty Meeple",
       "game": "One Piece",
       "product": "Shirahoshi (Alternate Art) [Extra Booster: One Piece Heroines Edition Vol. 2]",
-      "result": "product_http_429",
+      "result": "no_explicit_pickup_evidence:http_429,http_404",
       "observations": 0
     },
     {
