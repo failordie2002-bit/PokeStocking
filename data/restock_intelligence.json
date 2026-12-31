@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-30T18:26:32.585074+00:00",
+  "generated_at": "2026-12-31T18:44:07.900936+00:00",
   "forecasts": [
+    {
+      "store_id": "store-1463",
+      "retailer": "Walmart",
+      "city": "Christiansburg",
+      "state": "VA",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-30",
+      "observation_count": 3,
+      "forecast_type": "historical_estimate",
+      "confidence": "low",
+      "earliest_date": "2027-01-18",
+      "latest_date": "2027-02-03",
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-7764",
+      "retailer": "Walmart",
+      "city": "Rockingham",
+      "state": "NC",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-30",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
+    {
+      "store_id": "store-3711",
+      "retailer": "Walmart",
+      "city": "Nottingham",
+      "state": "MD",
+      "game": "pokemon",
+      "last_observed_date": "2026-12-30",
+      "observation_count": 1,
+      "forecast_type": "insufficient_evidence",
+      "confidence": "insufficient",
+      "earliest_date": null,
+      "latest_date": null,
+      "source_urls": [
+        "https://restockd.app/pokemon-in-store?retailer=walmart"
+      ]
+    },
     {
       "store_id": "store-10414",
       "retailer": "Best Buy",
@@ -930,22 +978,6 @@
       ]
     },
     {
-      "store_id": "store-1463",
-      "retailer": "Walmart",
-      "city": "Christiansburg",
-      "state": "VA",
-      "game": "pokemon",
-      "last_observed_date": "2026-11-29",
-      "observation_count": 2,
-      "forecast_type": "insufficient_evidence",
-      "confidence": "insufficient",
-      "earliest_date": null,
-      "latest_date": null,
-      "source_urls": [
-        "https://restockd.app/pokemon-in-store?retailer=walmart"
-      ]
-    },
-    {
       "store_id": "store-3543",
       "retailer": "Target",
       "city": "Hyattsville",
@@ -1035,8 +1067,8 @@
       "observation_count": 5,
       "forecast_type": "historical_estimate",
       "confidence": "medium",
-      "earliest_date": "2026-12-28",
-      "latest_date": "2027-01-01",
+      "earliest_date": "2027-01-01",
+      "latest_date": "2027-01-05",
       "source_urls": [
         "https://restockd.app/pokemon-in-store?retailer=target"
       ]
