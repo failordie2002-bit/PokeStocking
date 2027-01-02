@@ -1,20 +1,22 @@
 {
   "version": "29.0",
-  "checked_at": "2027-01-02T15:48:26.430968+00:00",
+  "checked_at": "2027-01-02T21:07:16.072057+00:00",
   "api_keys_required": false,
   "games": [
     "Digimon",
     "Disney Lorcana",
     "Gundam",
+    "Kayou",
     "Magic: The Gathering",
+    "One Piece",
     "Pokémon",
     "Riftbound",
     "Union Arena",
     "Weiß Schwarz",
     "Yu-Gi-Oh!"
   ],
-  "online_candidates": 51,
-  "products_checked": 51,
+  "online_candidates": 249,
+  "products_checked": 80,
   "verified_pickup_observations": 0,
   "pickup_available": 0,
   "pickup_unavailable": 0,
@@ -27,7 +29,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Target",
@@ -36,7 +38,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Best Buy",
@@ -45,7 +47,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Barnes & Noble",
@@ -54,7 +56,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Kohls",
@@ -63,7 +65,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Lowes",
@@ -72,7 +74,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "GameStop",
@@ -81,7 +83,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Ross",
@@ -90,7 +92,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Burlington",
@@ -99,7 +101,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Five Below",
@@ -108,7 +110,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Walgreens",
@@ -117,7 +119,7 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "CVS",
@@ -126,7 +128,7 @@
       "public_page_accessible": false,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     },
     {
       "retailer": "Dollar General",
@@ -135,96 +137,231 @@
       "public_page_accessible": true,
       "inventory_verified": false,
       "reason": "Homepage access is not product/store inventory evidence",
-      "checked_at": "2027-01-02T15:48:26.430968+00:00"
+      "checked_at": "2027-01-02T21:07:16.072057+00:00"
     }
   ],
   "check_outcomes": {
-    "no_explicit_pickup_evidence:http_404,http_404": 14,
-    "no_explicit_pickup_evidence:http_200,http_200": 32,
-    "product_http_429": 5
+    "no_explicit_pickup_evidence:http_404,http_404": 31,
+    "no_explicit_pickup_evidence:http_200,http_200": 30,
+    "product_http_429": 7,
+    "product_http_301": 4,
+    "product_http_404": 8
   },
   "checks": [
     {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Digimon",
-      "product": "Digimon Card Game - Rubeusdramon Starter Deck",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: Adventure on Kami's Island Booster Box (OP15)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Digimon",
-      "product": "Digimon Card Game: Gift Box - Classic Collection (EX-01)",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: The Azure Sea's Seven Booster Box (OP14)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
-      "game": "Digimon",
-      "product": "Digimon Card Game: Timeless Bonds Booster Box BT-26",
+      "retailer": "Bleecker Trading",
+      "game": "One Piece",
+      "product": "One Piece: The Time of Battle Booster Box (OP16)",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - 151 Gengar Vol 3 Booster Box",
+      "product": "Pokemon Japanese: Abyss Eye Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - 151 Hope Slim Booster Box",
+      "product": "Pokemon Japanese: Mega Dream Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - 2026 Lunar New Year Gift Box",
+      "product": "Pokemon Japanese: Snow Hazard Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Bulbasaur)",
+      "product": "Pokemon: Ascended Heroes Booster Bundle",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Charmander)",
+      "product": "Pokemon: Celebrations Mini Tin",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - Collect 151: The First Partner Gift Box (Squirtle)",
+      "product": "Pokemon: Chaos Rising 3-Pack Blister",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Chinese - Gem Pack Badge Set Booster Box",
+      "product": "Pokemon: Chaos Rising Booster Box",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Japanese - Battle Partners Booster Box",
+      "product": "Pokemon: Chaos Rising Booster Bundle",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Bleecker Trading",
       "game": "Pokémon",
-      "product": "Pokemon - Japanese - Glory of Team Rocket Attache Case Set (With Booster Box)",
+      "product": "Pokemon: Chaos Rising Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Chaos Rising Pokemon Center Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Lumiose City Mini Tin",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Evolution 2-Pack Blister (Vileplume)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Evolution Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Greninja ex Premium Collection Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Lucario ex League Battle Deck",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Moonlit Tin",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Mega Zygarde Premium Collection Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Booster Bundle Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Checklane Blister Pack",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Pitch Black Elite Trainer Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Pokémon",
+      "product": "Pokemon: Silver Tempest 3-Pack Blister",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Battles of Legend Glorious Gallery Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Blazing Dominion Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Chaos Origins Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Bleecker Trading",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh: Rarity Collection V Booster Box",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Cardrade",
+      "game": "Gundam",
+      "product": "Gundam Card Game - GD02 Dual Impact - Booster Display (24 packs)",
+      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Cardrade",
+      "game": "Yu-Gi-Oh!",
+      "product": "Yu-Gi-Oh! - Blazing Dominion (1st Edition) - Booster Display",
       "result": "no_explicit_pickup_evidence:http_404,http_404",
       "observations": 0
     },
@@ -442,14 +579,14 @@
       "retailer": "Hydropump Pokeshop",
       "game": "Riftbound",
       "product": "Riftbound TCG: Gift of the Rift Bundle",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "result": "product_http_429",
       "observations": 0
     },
     {
       "retailer": "Hydropump Pokeshop",
       "game": "Riftbound",
       "product": "Riftbound TCG: Set 4 - Vendetta Booster Box",
-      "result": "no_explicit_pickup_evidence:http_200,http_200",
+      "result": "product_http_429",
       "observations": 0
     },
     {
@@ -488,17 +625,87 @@
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Jersey's Cards & Comics LLC",
       "game": "Digimon",
-      "product": "Digimon Card Game - Digimon Generation Advanced Booster Box (AD-01)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Digimon Card Game - Resurgence Booster Pack",
+      "result": "product_http_301",
       "observations": 0
     },
     {
-      "retailer": "Triangle Area Trading Cards",
+      "retailer": "Jersey's Cards & Comics LLC",
       "game": "Digimon",
-      "product": "Digimon Card Game - Ignition of X Booster Box (BT27)",
-      "result": "no_explicit_pickup_evidence:http_404,http_404",
+      "product": "Digimon Card Game - Wolf of Friendship Starter Deck",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Magic: The Gathering",
+      "product": "Magic: The Gathering - Doctor Who Collector Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Jersey's Cards & Comics LLC",
+      "game": "Weiß Schwarz",
+      "product": "Weiss Schwarz TCG - Revue Starlight The Movie Booster Pack",
+      "result": "product_http_301",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case - My Little Pony-Friendship Eternal Cards-Moon Edition-004",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-KPop Demon Hunters-Collectible Trading Cards-Energy Edition(16 Boxes)",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-My Little Pony Trading Card Game-FantasyWonderlands-001-NA-Series1(32 Boxes)",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-My Little Pony-Friendship Eternal Cards-Moon Edition-002A-NA-Series 2(16 boxes, 12 packs per box)",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-My Little Pony-Friendship Eternal Cards-Rainbow Edition(24 Boxes)",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-NARUTO-Smriti Collectible Cards-Chapter Jin-004",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-NARUTO-Smriti Collectible Cards-Earth Scroll-002A-NA(24 Boxes, 20 Packs per Box)",
+      "result": "product_http_404",
+      "observations": 0
+    },
+    {
+      "retailer": "Kayou Official Store",
+      "game": "Kayou",
+      "product": "One Sealed Case-NARUTO-Smriti Collectible Cards-Earth Scroll-003",
+      "result": "product_http_404",
       "observations": 0
     }
   ],
